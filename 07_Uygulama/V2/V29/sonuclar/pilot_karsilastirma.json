@@ -1,0 +1,704 @@
+{
+  "ham_mevcut": {
+    "n": 15,
+    "cikti_orani": 1.0,
+    "SARI": 48.484,
+    "ekleme": 14.066,
+    "koruma": 63.65,
+    "silme": 67.737,
+    "KBKO_mikro": 0.889,
+    "KBKO_makro": 0.778,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.805,
+    "madde_chrF": 0.352,
+    "insan_etiketi": {
+      "H": 14,
+      "K": 1
+    }
+  },
+  "ham_e1": {
+    "n": 15,
+    "cikti_orani": 0.933,
+    "SARI": 50.088,
+    "ekleme": 17.313,
+    "koruma": 64.214,
+    "silme": 68.738,
+    "KBKO_mikro": 1.0,
+    "KBKO_makro": 1.0,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.776,
+    "madde_chrF": 0.365,
+    "insan_etiketi": {
+      "H": 10,
+      "K": 4,
+      "yok": 1
+    }
+  },
+  "ham_e2": {
+    "n": 15,
+    "cikti_orani": 1.0,
+    "SARI": 51.881,
+    "ekleme": 19.166,
+    "koruma": 65.74,
+    "silme": 70.737,
+    "KBKO_mikro": 1.0,
+    "KBKO_makro": 1.0,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.761,
+    "madde_chrF": 0.385,
+    "insan_etiketi": {
+      "H": 10,
+      "K": 5
+    }
+  },
+  "ham_e3": {
+    "n": 15,
+    "cikti_orani": 1.0,
+    "SARI": 53.628,
+    "ekleme": 23.204,
+    "koruma": 67.603,
+    "silme": 70.077,
+    "KBKO_mikro": 1.0,
+    "KBKO_makro": 1.0,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 1,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.677,
+    "madde_chrF": 0.253,
+    "insan_etiketi": {
+      "H": 9,
+      "K": 6
+    }
+  },
+  "hibrit_v26": {
+    "n": 15,
+    "cikti_orani": 0.733,
+    "SARI": 26.016,
+    "ekleme": 1.138,
+    "koruma": 38.655,
+    "silme": 38.254,
+    "KBKO_mikro": 0.778,
+    "KBKO_makro": 0.889,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 8,
+    "baslik_F1": 0.557,
+    "madde_chrF": 0.19,
+    "insan_etiketi": {
+      "etiketsiz": 11,
+      "yok": 4
+    }
+  },
+  "hibrit_v27": {
+    "n": 15,
+    "cikti_orani": 0.933,
+    "SARI": 38.26,
+    "ekleme": 15.476,
+    "koruma": 57.574,
+    "silme": 41.729,
+    "KBKO_mikro": 1.0,
+    "KBKO_makro": 1.0,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 6,
+    "baslik_F1": 0.75,
+    "madde_chrF": 0.33,
+    "insan_etiketi": {
+      "etiketsiz": 9,
+      "K": 3,
+      "yok": 1,
+      "H": 2
+    }
+  },
+  "hibrit_v28": {
+    "n": 15,
+    "cikti_orani": 0.267,
+    "SARI": 31.829,
+    "ekleme": 1.896,
+    "koruma": 34.412,
+    "silme": 59.179,
+    "KBKO_mikro": 0.278,
+    "KBKO_makro": 0.222,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.416,
+    "madde_chrF": 0.119,
+    "insan_etiketi": {
+      "yok": 11,
+      "etiketsiz": 4
+    }
+  },
+  "v29_yalniz_e3": {
+    "n": 15,
+    "cikti_orani": 0.8,
+    "SARI": 51.472,
+    "ekleme": 19.691,
+    "koruma": 63.528,
+    "silme": 71.196,
+    "KBKO_mikro": 0.889,
+    "KBKO_makro": 0.778,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.809,
+    "madde_chrF": 0.345,
+    "insan_etiketi": {
+      "H": 6,
+      "yok": 3,
+      "K": 6
+    },
+    "teknik_durum": {
+      "GECTI": 8,
+      "KALDI": 3,
+      "UYARILI": 4
+    },
+    "yontem": {
+      "E3": 12,
+      "SOZLUK": 3
+    }
+  },
+  "v29_e3_yedek": {
+    "n": 15,
+    "cikti_orani": 0.867,
+    "SARI": 52.124,
+    "ekleme": 19.621,
+    "koruma": 65.227,
+    "silme": 71.524,
+    "KBKO_mikro": 0.944,
+    "KBKO_makro": 0.889,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.814,
+    "madde_chrF": 0.364,
+    "insan_etiketi": {
+      "H": 6,
+      "yok": 2,
+      "K": 7
+    },
+    "teknik_durum": {
+      "GECTI": 9,
+      "KALDI": 2,
+      "UYARILI": 4
+    },
+    "yontem": {
+      "E3": 12,
+      "SOZLUK": 2,
+      "YEDEK": 1
+    }
+  },
+  "v29_coklu_aday": {
+    "n": 15,
+    "cikti_orani": 0.933,
+    "SARI": 51.08,
+    "ekleme": 19.803,
+    "koruma": 64.218,
+    "silme": 69.218,
+    "KBKO_mikro": 0.944,
+    "KBKO_makro": 0.889,
+    "KBKO_olculen_kayit": 9,
+    "KBKO_oge": 18,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.832,
+    "madde_chrF": 0.367,
+    "insan_etiketi": {
+      "etiketsiz": 4,
+      "H": 4,
+      "K": 6,
+      "yok": 1
+    },
+    "teknik_durum": {
+      "GECTI": 10,
+      "UYARILI": 4,
+      "KALDI": 1
+    },
+    "yontem": {
+      "E3_ORNEK_4": 1,
+      "E3_ORNEK_3": 1,
+      "E3": 10,
+      "E3_ORNEK_1": 2,
+      "SOZLUK": 1
+    }
+  },
+  "denetim_ayirimi_60": {
+    "H/GECTI": 13,
+    "H/KALDI": 15,
+    "H/UYARILI": 15,
+    "K/GECTI": 9,
+    "K/UYARILI": 7,
+    "Y/KALDI": 1
+  },
+  "denetim_detay": [
+    [
+      "mevcut",
+      1,
+      "H",
+      "KALDI",
+      [
+        "uretim/yabanci_yazi"
+      ]
+    ],
+    [
+      "mevcut",
+      33,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/iyelik_degisti"
+      ]
+    ],
+    [
+      "mevcut",
+      44,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      73,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      89,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      118,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      126,
+      "K",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      157,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "mevcut",
+      182,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "mevcut",
+      198,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      199,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "mevcut",
+      200,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "mevcut",
+      205,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      273,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "mevcut",
+      279,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e1",
+      1,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      33,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/iyelik_degisti"
+      ]
+    ],
+    [
+      "e1",
+      44,
+      "H",
+      "KALDI",
+      [
+        "hukuki/mantiksal_baglac"
+      ]
+    ],
+    [
+      "e1",
+      73,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      89,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      118,
+      "H",
+      "KALDI",
+      [
+        "olumsuzluk/yon_degisimi"
+      ]
+    ],
+    [
+      "e1",
+      126,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      157,
+      "K",
+      "UYARILI",
+      []
+    ],
+    [
+      "e1",
+      182,
+      "Y",
+      "KALDI",
+      [
+        "uretim/kesildi",
+        "uretim/gecersiz_json"
+      ]
+    ],
+    [
+      "e1",
+      198,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      199,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      200,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "e1",
+      205,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e1",
+      273,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e1",
+      279,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e2",
+      1,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e2",
+      33,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/iyelik_degisti"
+      ]
+    ],
+    [
+      "e2",
+      44,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e2",
+      73,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e2",
+      89,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e2",
+      118,
+      "K",
+      "UYARILI",
+      []
+    ],
+    [
+      "e2",
+      126,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e2",
+      157,
+      "K",
+      "UYARILI",
+      []
+    ],
+    [
+      "e2",
+      182,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/kip_degisti"
+      ]
+    ],
+    [
+      "e2",
+      198,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "e2",
+      199,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e2",
+      200,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "e2",
+      205,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e2",
+      273,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e2",
+      279,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e3",
+      1,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      33,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/iyelik_degisti",
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "e3",
+      44,
+      "H",
+      "UYARILI",
+      []
+    ],
+    [
+      "e3",
+      73,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      89,
+      "H",
+      "KALDI",
+      [
+        "sayisal/yeni_sayi"
+      ]
+    ],
+    [
+      "e3",
+      118,
+      "K",
+      "UYARILI",
+      []
+    ],
+    [
+      "e3",
+      126,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      157,
+      "K",
+      "UYARILI",
+      []
+    ],
+    [
+      "e3",
+      182,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      198,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      199,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      200,
+      "H",
+      "KALDI",
+      [
+        "taraf_kip/taraf_degisti"
+      ]
+    ],
+    [
+      "e3",
+      205,
+      "H",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      273,
+      "K",
+      "GECTI",
+      []
+    ],
+    [
+      "e3",
+      279,
+      "K",
+      "UYARILI",
+      []
+    ]
+  ]
+}

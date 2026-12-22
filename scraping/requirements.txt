@@ -1,0 +1,5 @@
+# Surumler toplama sirasinda kaydedilmedi; sabitlenmedi.
+pandas
+requests
+beautifulsoup4
+pymupdf

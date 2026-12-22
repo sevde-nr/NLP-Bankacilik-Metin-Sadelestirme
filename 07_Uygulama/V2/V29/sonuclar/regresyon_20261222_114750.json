@@ -1,0 +1,162 @@
+{
+  "zaman": "2026-12-22T11:47:50",
+  "toplam": 508,
+  "hatali_modul": [],
+  "moduller": [
+    {
+      "modul": "test_aday_guvenlik_v25",
+      "adet": 15,
+      "gecti": true
+    },
+    {
+      "modul": "test_aday_secici_v2",
+      "adet": 24,
+      "gecti": true
+    },
+    {
+      "modul": "test_alti_baglam_v24",
+      "adet": 1,
+      "gecti": true
+    },
+    {
+      "modul": "test_anlamsal_kontrol",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_hukuki_baglam_v24",
+      "adet": 6,
+      "gecti": true
+    },
+    {
+      "modul": "test_hukuki_kip_v24",
+      "adet": 20,
+      "gecti": true
+    },
+    {
+      "modul": "test_hukuki_kontrol",
+      "adet": 20,
+      "gecti": true
+    },
+    {
+      "modul": "test_kategori_dayaniklilik",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_kategori_kontrolu",
+      "adet": 20,
+      "gecti": true
+    },
+    {
+      "modul": "test_kategori_nli",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_kategori_v24",
+      "adet": 33,
+      "gecti": true
+    },
+    {
+      "modul": "test_madde_no_v24",
+      "adet": 36,
+      "gecti": true
+    },
+    {
+      "modul": "test_mantiksal_baglac_dayaniklilik",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_mantiksal_baglac_kontrolu",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_olumsuzluk_v25",
+      "adet": 15,
+      "gecti": true
+    },
+    {
+      "modul": "test_sayi_normalizasyonu",
+      "adet": 15,
+      "gecti": true
+    },
+    {
+      "modul": "test_sayi_normalizasyonu_v21",
+      "adet": 20,
+      "gecti": true
+    },
+    {
+      "modul": "test_sinir_durumlari",
+      "adet": 30,
+      "gecti": true
+    },
+    {
+      "modul": "test_taraf_eylem_cikarim",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_taraf_eylem_dayaniklilik",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_taraf_eylem_kontrolu",
+      "adet": 6,
+      "gecti": true
+    },
+    {
+      "modul": "test_taraf_eylem_v22",
+      "adet": 10,
+      "gecti": true
+    },
+    {
+      "modul": "test_tarih_v24",
+      "adet": 32,
+      "gecti": true
+    },
+    {
+      "modul": "test_uretim_motoru_v2",
+      "adet": 11,
+      "gecti": true
+    },
+    {
+      "modul": "test_guvenli_sade",
+      "adet": 15,
+      "gecti": true
+    },
+    {
+      "modul": "hibrit_v26.test_hibrit_motor",
+      "adet": 13,
+      "gecti": true
+    },
+    {
+      "modul": "test_kritik_cikar",
+      "adet": 17,
+      "gecti": true
+    },
+    {
+      "modul": "test_kritik_v27",
+      "adet": 18,
+      "gecti": true
+    },
+    {
+      "modul": "hibrit_v26.test_sade_v27",
+      "adet": 18,
+      "gecti": true
+    },
+    {
+      "modul": "testler.test_v29",
+      "adet": 42,
+      "gecti": true
+    },
+    {
+      "modul": "testler.test_gpu_akisi",
+      "adet": 1,
+      "gecti": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿Model;Eğitim kaydı;Adım;Seçilen epoch;Eğitim kaybı (epoch ort.);Eğitim ortamındaki val kaybı;Yerel val kaybı, özgün val;Yerel val kaybı, düzeltilmiş val;Token doğruluğu, özgün val
+V1;231;45;3;0,411;0,527;0,573;0,583;0,851
+E1;231;45;3;0,404;0,536;0,536;0,546;0,860
+E2;331;63;3;0,380;0,517;0,511;0,517;0,867
+E3;530;102;2;0,431;0,510;0,503;0,510;0,867

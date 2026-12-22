@@ -1,0 +1,587 @@
+{
+  "n": 50,
+  "E3_ham": {
+    "n": 50,
+    "cikti_orani": 0.98,
+    "SARI": 53.444208836719135,
+    "ekleme": 20.51893173242625,
+    "koruma": 67.50250530805589,
+    "silme": 72.31118946967527,
+    "KBKO_mikro": 0.9629629629629629,
+    "KBKO_makro": 0.9333333333333333,
+    "KBKO_olculen_kayit": 30,
+    "KBKO_oge": 108,
+    "uydurma_sayi": 2,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.6715328467153284,
+    "madde_chrF": 0.2689453802490709,
+    "baslik_F1_detay": {
+      "islem": 0.936,
+      "kosul": 0.476,
+      "sure": 0.222,
+      "tutar_oran": 0.65,
+      "yukumluluk": 0.667,
+      "hak_yetki": 0.595,
+      "kisitlama_yasak": 0.133,
+      "sonuc": 0.857
+    },
+    "V1_SARI": 55.319440373923186,
+    "kosullu": {
+      "n": 49,
+      "SARI": 53.608742774847315,
+      "KBKO_mikro": 0.9904761904761905,
+      "baslik_F1": 0.6831683168316832,
+      "madde_chrF": 0.2800645690965777
+    },
+    "benzerlik_medyan": 0.6923076923076923,
+    "neredeyse_kopya_0.95": 1,
+    "atesman": 24.835733082561443
+  },
+  "V2.8": {
+    "n": 50,
+    "cikti_orani": 0.3,
+    "SARI": 32.164173004110715,
+    "ekleme": 2.1607585481614975,
+    "koruma": 31.916717270599705,
+    "silme": 62.41504319357095,
+    "KBKO_mikro": 0.21296296296296297,
+    "KBKO_makro": 0.3333333333333333,
+    "KBKO_olculen_kayit": 30,
+    "KBKO_oge": 108,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.3129251700680272,
+    "madde_chrF": 0.09112250845213485,
+    "baslik_F1_detay": {
+      "islem": 0.085,
+      "kosul": 0.286,
+      "sure": 0.421,
+      "tutar_oran": 0.286,
+      "yukumluluk": 0.091,
+      "hak_yetki": 0.526,
+      "kisitlama_yasak": 0.5,
+      "sonuc": 0.367
+    },
+    "V1_SARI": 29.837523730615818,
+    "kosullu": {
+      "n": 15,
+      "SARI": 22.95094036523268,
+      "KBKO_mikro": 1.0,
+      "baslik_F1": 0.7076923076923077,
+      "madde_chrF": 0.3034906686463665
+    },
+    "benzerlik_medyan": 0.9825581395348837,
+    "neredeyse_kopya_0.95": 14,
+    "atesman": 22.0059371574937
+  },
+  "V2.9_yeniden_uretimsiz": {
+    "n": 50,
+    "cikti_orani": 0.78,
+    "SARI": 49.06366270152432,
+    "ekleme": 15.904569473776867,
+    "koruma": 59.85512693557909,
+    "silme": 71.43129169521703,
+    "KBKO_mikro": 0.8333333333333334,
+    "KBKO_makro": 0.7333333333333333,
+    "KBKO_olculen_kayit": 30,
+    "KBKO_oge": 108,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.7285067873303168,
+    "madde_chrF": 0.30738465148555133,
+    "baslik_F1_detay": {
+      "islem": 0.857,
+      "kosul": 0.775,
+      "sure": 0.731,
+      "tutar_oran": 0.651,
+      "yukumluluk": 0.703,
+      "hak_yetki": 0.72,
+      "kisitlama_yasak": 0.211,
+      "sonuc": 0.727
+    },
+    "V1_SARI": 48.259393916701704,
+    "kosullu": {
+      "n": 39,
+      "SARI": 52.132388130882305,
+      "KBKO_mikro": 0.989010989010989,
+      "baslik_F1": 0.8385416666666667,
+      "madde_chrF": 0.43162374407204596
+    },
+    "benzerlik_medyan": 0.7073170731707317,
+    "neredeyse_kopya_0.95": 1,
+    "atesman": 24.871271043414605
+  },
+  "V2.9": {
+    "n": 50,
+    "cikti_orani": 0.88,
+    "SARI": 50.417507727082636,
+    "ekleme": 17.296057098667617,
+    "koruma": 62.85863171254407,
+    "silme": 71.09783437003624,
+    "KBKO_mikro": 0.8888888888888888,
+    "KBKO_makro": 0.8333333333333334,
+    "KBKO_olculen_kayit": 30,
+    "KBKO_oge": 108,
+    "uydurma_sayi": 0,
+    "aynen_kopya": 0,
+    "baslik_F1": 0.7761194029850746,
+    "madde_chrF": 0.35055422293707783,
+    "baslik_F1_detay": {
+      "islem": 0.899,
+      "kosul": 0.847,
+      "sure": 0.8,
+      "tutar_oran": 0.667,
+      "yukumluluk": 0.75,
+      "hak_yetki": 0.679,
+      "kisitlama_yasak": 0.3,
+      "sonuc": 0.805
+    },
+    "V1_SARI": 52.30593051859949,
+    "kosullu": {
+      "n": 44,
+      "SARI": 52.47462676254391,
+      "KBKO_mikro": 0.9896907216494846,
+      "baslik_F1": 0.8367816091954025,
+      "madde_chrF": 0.4255221441073565
+    },
+    "benzerlik_medyan": 0.7084972462627852,
+    "neredeyse_kopya_0.95": 1,
+    "atesman": 25.231198371060945
+  },
+  "temel_cizgi": {
+    "kaynak_kopyasi_SARI": 18.45437502045863,
+    "tum_basliklar_F1": 0.7519500780031202,
+    "atesman_kaynak": 16.87727010702522,
+    "atesman_referans": 25.526683871671683
+  },
+  "bootstrap_fark_%95": {
+    "V2.9 - E3_ham SARI": [
+      -3.027,
+      -7.003,
+      0.134
+    ],
+    "V2.9 - E3_ham chrF": [
+      0.082,
+      0.021,
+      0.143
+    ],
+    "V2.9 - V2.9_yeniden_uretimsiz SARI": [
+      1.354,
+      0.264,
+      2.994
+    ],
+    "V2.9 - V2.9_yeniden_uretimsiz chrF": [
+      0.043,
+      0.01,
+      0.087
+    ],
+    "V2.9 - V2.8 SARI": [
+      18.253,
+      12.794,
+      24.073
+    ],
+    "V2.9 - V2.8 chrF": [
+      0.259,
+      0.174,
+      0.339
+    ]
+  },
+  "yeniden_uretim": {
+    "tetiklenen": 11,
+    "adim_basari": {
+      "E3_IPUCU": [
+        4,
+        10
+      ],
+      "E3_ORNEK_1": [
+        0,
+        1
+      ],
+      "E3_ORNEK_2": [
+        1,
+        1
+      ],
+      "YEDEK": [
+        0,
+        6
+      ]
+    },
+    "ek_sure_sn": 1167.4,
+    "ilk_uretim_sn": 1817.0,
+    "kayitlar": [
+      {
+        "id": 33,
+        "secilen": "SOZLUK",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/iyelik_degisti",
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 15.123,
+            "token": 338
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/iyelik_degisti",
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 35.49,
+            "token": 352
+          },
+          {
+            "ad": "YEDEK",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/iyelik_degisti"
+            ],
+            "sn": 48.32,
+            "token": 459
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "secilen": "SOZLUK",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "hukuki/celiski"
+            ],
+            "sn": 30.62,
+            "token": 330
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "KALDI",
+            "red": [
+              "hukuki/celiski"
+            ],
+            "sn": 43.31,
+            "token": 489
+          },
+          {
+            "ad": "YEDEK",
+            "durum": "KALDI",
+            "red": [
+              "anlamsal/celiski"
+            ],
+            "sn": 45.79,
+            "token": 391
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "secilen": "E3_IPUCU",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "sayisal/yeni_sayi"
+            ],
+            "sn": 9.387,
+            "token": 258
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "GECTI",
+            "red": [],
+            "sn": 28.61,
+            "token": 259
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "secilen": "E3_ORNEK_2",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "uretim/kesildi",
+              "uretim/gecersiz_json"
+            ],
+            "sn": 148.72,
+            "token": 1400
+          },
+          {
+            "ad": "E3_ORNEK_1",
+            "durum": "KALDI",
+            "red": [
+              "uretim/kesildi",
+              "uretim/gecersiz_json"
+            ],
+            "sn": 130.11,
+            "token": 1400
+          },
+          {
+            "ad": "E3_ORNEK_2",
+            "durum": "UYARILI",
+            "red": [],
+            "sn": 116.52,
+            "token": 1134
+          }
+        ]
+      },
+      {
+        "id": 127,
+        "secilen": "E3_IPUCU",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 24.0,
+            "token": 174
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "UYARILI",
+            "red": [],
+            "sn": 21.57,
+            "token": 236
+          }
+        ]
+      },
+      {
+        "id": 200,
+        "secilen": "SOZLUK",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 15.123,
+            "token": 406
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 53.29,
+            "token": 501
+          },
+          {
+            "ad": "YEDEK",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 62.15,
+            "token": 607
+          }
+        ]
+      },
+      {
+        "id": 219,
+        "secilen": "SOZLUK",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 88.75,
+            "token": 916
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "KALDI",
+            "red": [
+              "hukuki/celiski",
+              "hukuki/mantiksal_baglac"
+            ],
+            "sn": 80.18,
+            "token": 781
+          },
+          {
+            "ad": "YEDEK",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 64.87,
+            "token": 626
+          }
+        ]
+      },
+      {
+        "id": 236,
+        "secilen": "SOZLUK",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/iyelik_degisti",
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 45.4,
+            "token": 492
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/iyelik_degisti",
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 76.42,
+            "token": 777
+          },
+          {
+            "ad": "YEDEK",
+            "durum": "KALDI",
+            "red": [
+              "taraf_kip/iyelik_degisti",
+              "taraf_kip/taraf_degisti"
+            ],
+            "sn": 67.88,
+            "token": 648
+          }
+        ]
+      },
+      {
+        "id": 244,
+        "secilen": "E3_IPUCU",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "olumsuzluk/yon_degisimi"
+            ],
+            "sn": 43.28,
+            "token": 350
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "GECTI",
+            "red": [],
+            "sn": 33.21,
+            "token": 309
+          }
+        ]
+      },
+      {
+        "id": 303,
+        "secilen": "E3_IPUCU",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "sayisal/sayi_tekrari_farki"
+            ],
+            "sn": 14.383,
+            "token": 383
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "GECTI",
+            "red": [],
+            "sn": 39.0,
+            "token": 410
+          }
+        ]
+      },
+      {
+        "id": 314,
+        "secilen": "SOZLUK",
+        "adimlar": [
+          {
+            "ad": "E3",
+            "durum": "KALDI",
+            "red": [
+              "olumsuzluk/yon_degisimi"
+            ],
+            "sn": 100.78,
+            "token": 956
+          },
+          {
+            "ad": "E3_IPUCU",
+            "durum": "KALDI",
+            "red": [
+              "olumsuzluk/yon_degisimi"
+            ],
+            "sn": 111.8,
+            "token": 1175
+          },
+          {
+            "ad": "YEDEK",
+            "durum": "KALDI",
+            "red": [
+              "sayisal/sayi_tekrari_farki"
+            ],
+            "sn": 108.87,
+            "token": 1033
+          }
+        ]
+      }
+    ]
+  },
+  "hata_dagilimi_E3_ilk": {
+    "teknik": {
+      "GECTI": 26,
+      "KALDI": 11,
+      "UYARILI": 13
+    },
+    "red": {
+      "taraf_kip/taraf_degisti": 5,
+      "taraf_kip/iyelik_degisti": 2,
+      "hukuki/celiski": 1,
+      "sayisal/yeni_sayi": 1,
+      "uretim/gecersiz_json": 1,
+      "uretim/kesildi": 1,
+      "olumsuzluk/yon_degisimi": 2,
+      "sayisal/sayi_tekrari_farki": 1
+    },
+    "uyari": {
+      "anlamsal/inceleme": 12,
+      "hukuki/yeni": 3,
+      "hukuki/inceleme": 5,
+      "hukuki/eksik": 2,
+      "olumsuzluk/suphe": 3
+    },
+    "denetlenmeyen": {
+      "taraf_kip": 15
+    }
+  },
+  "kritik": {
+    "atilan": 8,
+    "neden": {
+      "olumsuzluk_degisti": 1,
+      "baslik_veya_sayi_celiskisi": 7,
+      "taraf_veya_kip_degisti": 1
+    },
+    "koken": {
+      "model": 196,
+      "kural": 105
+    }
+  },
+  "V2.8_neden": {
+    "kaynak_aynen_korundu": 29,
+    "kural_tabani_insan_incelemesi": 15,
+    "guvenli_birlesik_cikti_yok": 6
+  },
+  "V2.8_kaynak": {
+    "kayitli_pilot": 15,
+    "yeniden_dogrulama": 35
+  }
+}

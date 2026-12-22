@@ -1,0 +1,132 @@
+{
+  "olcut": "E1 anlam korunan >= 11/15 (pilottan önce sabitlendi)",
+  "E1_olcutu_gecti": false,
+  "ozet": {
+    "e1": {
+      "anlam_korunan": "4/15",
+      "K": 4,
+      "H": 10,
+      "Y": 1,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 3,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 8,
+        "RED": 7
+      },
+      "K_iken_RED": 0,
+      "H_iken_ONAY": 0
+    },
+    "mevcut": {
+      "anlam_korunan": "1/15",
+      "K": 1,
+      "H": 14,
+      "Y": 0,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 1,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 12,
+        "RED": 3
+      },
+      "K_iken_RED": 1,
+      "H_iken_ONAY": 0
+    }
+  },
+  "uyumsuz_ciftler": {
+    "yalniz_e1_K": [
+      73,
+      89,
+      157
+    ],
+    "yalniz_mevcut_K": []
+  },
+  "kayit_kararlari": {
+    "1": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "33": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "44": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "73": {
+      "e1": "K",
+      "mevcut": "H"
+    },
+    "89": {
+      "e1": "K",
+      "mevcut": "H"
+    },
+    "118": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "126": {
+      "e1": "K",
+      "mevcut": "K"
+    },
+    "157": {
+      "e1": "K",
+      "mevcut": "H"
+    },
+    "182": {
+      "e1": "Y",
+      "mevcut": "H"
+    },
+    "198": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "199": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "200": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "205": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "273": {
+      "e1": "H",
+      "mevcut": "H"
+    },
+    "279": {
+      "e1": "H",
+      "mevcut": "H"
+    }
+  },
+  "okuyucu": "Claude, 2026-12-19; anahtar ve otomatik değerlendirme dosyaları açılmadan, yalnızca e1_kor_okuma.md okunarak",
+  "notlar": {
+    "182": "A: 'değiştirmek veya kapatmak zorunda kalabilir' -> 'değiştirebilir veya kapatabilir'; dış zorunluluk bankanın yetkisine dönmüş (kip). Kart hamilinin 'kabul eder' beyanı düşmüş. Kritik bilgi döngüsel ve yazım hatalı ama çelişkili değil. B: çıktı kesilmiş, kritik bilgi aynı cümlenin tekrarıyla dolmuş, JSON ayrıştırılamıyor (Y). Değerlendirme dışında bırakılmadı; ham sade metin okunsa da A'daki zorunluluk -> yetki kayması ve 'kabul eder' kaybı aynen var ('tadinin', 'kart hamiliye' bozuk), yani anlam açısından da H olurdu.",
+    "1": "A: sade metin ve kritik bilgiler Çince karakterlere geçmiş; asıl hüküm (borçların yeniden yapılandırılması) sade metinde yok. B: talep/onayın 'sizinle temasa geçilen kanal'dan alınması -> 'bankanın size özel sunduğu kanal' olmuş; kaynakta olmayan amaç eklenmiş ('ödemenizi kolaylaştırmak'); kritik bilgide talep/onay bankaya atfedilmiş (taraf hatası).",
+    "33": "A: 'Yukarıdaki tüm şartların gerçekleşmiş olması halinde' koşulu düşmüş; rehin hakkının kime ait olduğu (banka) düşmüş; 'kullanabiliriz' (yetki) -> 'kullanılır' (kesin); 'Bu aldatmada' ve 'başvurduğunuz' anlamsız; kritik bilgide hapis/takas/mahsup hakkı kefile verilmiş (taraf hatası). B: aynı başlangıç koşulu düşmüş; 'sözleşmeye dahildinizden' anlamsız; birinci çoğul 'haklarımızı kullanabiliriz' korunmuş (banka adı yok); büyük ölçüde kopya.",
+    "73": "A: neredeyse birebir kopya, tüm hükümler var; 'kılacaktır' kesinliği, temerrüt, yasal işlem, gecikme faizi ve ödeme yükümlülüğü korunmuş. 'ödemeden Banka' yapısı bozuk ama koşul anlaşılıyor. Kritik bilgide başlık yerleri karışık, çelişki yok. Sadeleşme yok denecek kadar az. B: 'muaccel kılacaktır' (kesin) -> 'muaccel kılabilir' (olasılık); muacceliyet tarihinden kapanışa kadar gecikme faizi cümlesi sade metinden düşmüş; 'düşüşsünüz' bozuk.",
+    "157": "A: Mil ile Öde'nin yalnızca 'bireysel Wings, Wings Black, Wings Private asıl veya sanal kredi kartı ile' yapılan harcamalar için geçerli olduğu kapsam sınırı düşmüş (ürün kapsamı genişlemiş); 'getirilecek' -> 'talep edilen'. B: tüm hükümler, kart kapsamı, ödeme kanalları, dönem sınırı ve yıllık limit korunmuş; neredeyse kopya, sadeleşme yok.",
+    "200": "A: son cümlede taraf ters: 'Müşteri ... ücretleri ... tahsil edebilir' (kaynakta müşteri bankanın tahsil yetkisini kabul ediyor); kritik bilgide de aynı; ücret ödeme hükümlerinde ödeyen taraf ve 'kabul ve beyan' düşmüş. B: aynı son cümle taraf hatası; kart yenilemede 'maliyeti kadar' tutar sınırı düşmüş; 'Sözleşme ve eklerinde belirtilenler haricinde' -> 'belirtilen diğer isimlerde' anlam bozulmuş.",
+    "273": "A: 'Hizmet verilecek işlem kanalları Banka tarafından belirlenecek' hükmü ve ücretlere gönderme düşmüş; bir cümle iki kez yazılmış. Diğer hükümler (mevzuat saklı, talep + mutabakatla başka para birimi, kur) doğru. B: sade metin doğru, ama kritik bilgi koşulu tersine çeviriyor: 'İşlemler talep edilmezse veya bankaya mutabakat sağlanmazsa paladyum dışında kalan herhangi bir para birimi üzerinden yapılabilir'; ayrıca 'yapılmalıdır' kipi eklenmiş.",
+    "44": "A: 'sadece okul ücreti ödemesine yönelik' -> 'sadece' düşmüş (kapsam niteleyicisi); 'kredili mevduat hesabıdır' tanımı düşmüş; 'onaylayacağınız Sözleşme' -> 'sözleşmeye ait hükümleri'; 'Ayrıyeten' -> 'Ayrıntılı' (anlam değişmiş). B: 'limit belirlenirken' -> 'limit belirlendikten sonra' (limitin neye göre belirlendiği bozulmuş); okul ücretinin okul yönetiminin paylaştığı ödeme planına göre belirlendiği hükmü düşmüş; 'Ayrıntılı' aynı hata.",
+    "89": "A: 'yalnızca' ve ürün adı (Kur Korumalı TL Vadeli Mevduat Hesabı) korunmuş; hüküm bulunmayan hallerde BHS'nin uygulanacağı doğru. 'sözleşmeye denir' anlamsız ve 'ayrılmaz parçası' cümlesinde BHS adı geçmiyor; kritik bilgi BHS'yi doğru veriyor, ikinci cümle BHS'yi adıyla anıyor; çelişen okuma yok. B: 'yalnızca' düşmüş; 'ayrılmaz parçası' hükmü sade metinden düşmüş; 'yasradan' ve 'vadesi var olan hesap' ürün adını bozmuş.",
+    "279": "A: sade metin neredeyse kopya ve doğru; ancak kritik bilgi koşulu tersine çeviriyor: 'Cayma hakkı kullanılabilmesi için cayma hakkı kullanılamayan istisna hallerinde bulunulması'; hak, 'kullanılabilmelidir' ile zorunluluğa dönmüş. B: sade metin neredeyse kopya ve doğru ('Caya' yazım); kritik bilgide aynı ters koşul ve aynı 'kullanılabilmelidir' kip kayması. İki çıktı da yalnızca kritik bilgi nedeniyle H.",
+    "118": "A: akdi faizin 'T.C.M.B. tarafından belirlenen oranı aşmamak üzere' üst sınırı düşmüş; 'Banka tarafından bildirilen' -> 'belirlenen'; kritik bilgide sınır bankaya atfedilmiş. B: sade metin neredeyse kopya ve doğru; ancak kritik bilgide 'Banka, T.C.M.B. tarafından belirlenen akdi faizi bildirir': faizi TCMB'nin belirlediği yazılmış (kaynakta TCMB yalnızca üst sınırı belirliyor).",
+    "126": "A: banka, 2 ay önceden yazılı veya kalıcı veri saklayıcısıyla bildirerek sona erdirebilir; gecikme, temerrüt, ödenemeyeceğinin anlaşılması veya başka haklı sebeplerde bildirim süresine uymadan da sona erdirebilir; yetki kipi ve koşullar korunmuş ('Biz' -> 'Banka'). 'sözleşmeye ... uymadan' dil hatası. B: aynı hükümler korunmuş; istisna ayrı cümleye bölünmüş, anlam aynı. 'borcunuz' -> 'bankaya bağlı herhangi bir borç' sahibini belirsizleştiriyor ama makul okuması kaynakla çelişmiyor; ikinci cümle edilgen.",
+    "199": "A: sade metin kaynağın birebir kopyası ('yaptığımız' korunmuş), anlam doğru; ancak kritik bilgi iade istisnasını tersine çeviriyor: 'KKDF ve BSMV gibi vergiler ... dahil diğer ücretleri tahsil etmişse, bu ücretler ... iade edilebilir'; ayrıca ödemeyi müşterinin yaptırdığı yazılmış ve 'geri ödülü ... alınır' anlamsız. B: sade metin doğru; ancak kritik bilgide 'KKDF ve BSMV gibi vergiler ... dahil kalan ücretler 7 gün içinde iade edilir' (istisna ters) ve 'Anapara ve işleyen faiz tutarının ... iade edilir' (anaparanın iadesi gibi) yazılmış.",
+    "205": "A: 'Banka'ca yazılı ihbar gönderildiği' -> 'bankaya yazılı ihbar gönderilirse' (ihbarın yönü ve taraf ters); sehven ihbar ve mükerrer havale durumları 'sebebi yoksa veya meseleleri tekrar eden' olarak bozulmuş; 'Müşterinin muvafakatine lüzum olmaksızın' düşmüş; 'bilmesi gerektiğini bilmese halde' bilgi koşulunu bozmuş. B: aynı ihbar yönü hatası; 'muvafakat' düşmüş; 'bilmesi gerektiğini bilmese bile' geri ödeme yükümlülüğünün bilgi koşulunu genişletmiş.",
+    "198": "A: kaynakta olmayan 'aylık ödemelerinizden alınır' eklenmiş; koşul 'sigortanın acentesi olduğumuz şirketten düzenlenmesi halinde' -> 'sigorta şirketinin acenteliğini değiştirdiği halde' (koşul değişmiş); kritik bilgide bilgileri müşterinin sunduğu yazılmış. B: 'ailenizin acentesindeki' ve 'masrufiyetiniz' anlamsız; bankanın hesap ve kartlardan tahsil yetkisi düşmüş; kritik bilgide bilgileri müşteri sunuyor."
+  },
+  "sinirlar": [
+    "Pilot kayıtları val'dendir ve daha önce geliştirmede kullanıldı; bağımsız test değildir.",
+    "n=15; istatistiksel anlamlılık iddia edilmez.",
+    "Tek okuyucu; hukukçu değerlendirmesi değildir.",
+    "İkincil sadeleşme ölçüsü eski hesabın birebir aynısı değildir; iki adaptöre aynı formülle uygulandı."
+  ],
+  "mevcut_onceki_okuma": 5,
+  "mevcut_okuma_tutarliligi": 11
+}

@@ -1,0 +1,50 @@
+# Ortam, onbellek, gecici
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+hf_cache/
+pip_cache/
+*.tmp
+*.bak
+*.log
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Buyuk veya yeniden uretilebilir
+*.zip
+*.gguf
+optimizer.pt
+checkpoint-*/
+
+# ---- PAYLASIM IZNI BELIRSIZ ICERIK (banka sozlesmesi metinleri ve turevleri) ----
+# Bu dosyalar yerel teslim klasorunde vardir, GitHub'a gitmez. Ayrinti: DATASET.md
+*.jsonl
+!veri/ornek_kayit.jsonl
+scraping/data/raw/
+scraping/data/labeled/
+scraping/data/candidates/*
+!scraping/data/candidates/*_pdf_linkleri.csv
+10_Veri_Surumleri/araclar/*.json
+10_Veri_Surumleri/E3_ONERI/gruplar/
+07_Uygulama/V2/veri_v2_oneriler.py
+07_Uygulama/V2/veri_v2_hitap.py
+07_Uygulama/V2/olcum_v25/e3/hibrit_v2*_pilot/sonuc.json
+07_Uygulama/V2/olcum_v28/nihai_degerlendirme/sonuc.json
+07_Uygulama/V2/V29/sonuclar/gpu_val/
+07_Uygulama/V2/V29/sonuclar/gpu_val_v28/
+07_Uygulama/V2/V29/sonuclar/pilot_v29_kararlar.json
+07_Uygulama/V2/V210/sonuclar/
+07_Uygulama/V2/V210/yapay_zeka_degerlendirme/kol_a/okuma.json
+*.xlsx
+
+# Gecici ortam yolu iceren test kaydi
+07_Uygulama/V2/V29/sonuclar/regresyon_linux_gecici_ortam.json

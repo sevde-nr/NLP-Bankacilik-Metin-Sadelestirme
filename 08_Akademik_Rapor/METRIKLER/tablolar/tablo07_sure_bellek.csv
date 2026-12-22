@@ -1,0 +1,9 @@
+﻿Ölçüm;Değer
+Nihai akış, toplam süre (41 kayıt): ortanca / ortalama / p90 / en uzun;52 / 78 / 166 / 395 sn
+Metin üretimi: ortanca / p90;37 / 122 sn
+Denetim ve diğer (NLI CPU'da): ortanca / p90;13 / 27 sn
+Tek denemede biten kayıt;33/41
+İlk üretim hızı;9,0 belirteç/sn
+Tepe GPU belleği, ham model pilotu (4'lü toplu üretim);2,64 GB
+Tepe GPU belleği, kayıp ölçümü;3,87 GB
+Tepe GPU belleği, nihai motor;ölçülmedi

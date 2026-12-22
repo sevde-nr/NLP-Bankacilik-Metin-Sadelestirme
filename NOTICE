@@ -1,0 +1,7 @@
+Built with Qwen.
+
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+05_Nihai_Sonuclar/E3_qlora_3b_20261221_171324/adapter_e3_qlora, Qwen/Qwen2.5-3B-Instruct modelinin LoRA ile ince
+ayarlanmis turevidir (temel agirliklar degistirilmedi, ek agirliklar egitildi). Lisans: LICENSES/QWEN_RESEARCH_LICENSE.txt
+NLI modeli MoritzLaurer/mDeBERTa-v3-base-mnli-xnli depoda yoktur, MIT lisanslidir ve ayrica indirilir.

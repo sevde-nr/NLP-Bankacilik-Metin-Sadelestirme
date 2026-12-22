@@ -1,0 +1,372 @@
+{
+ "val": {
+  "n": 50,
+  "veri": "val (gelistirme)",
+  "otomatik": {
+   "E3_ham": {
+    "cikti": 49,
+    "SARI": 53.444208836719135,
+    "KBKO": 0.9629629629629629,
+    "uydurma_sayi": 2,
+    "baslik_F1": 0.6715328467153284,
+    "madde_chrF": 0.26894538024907083,
+    "atesman": 24.835733082561443,
+    "V1_SARI": 55.319440373923186,
+    "baslik_F1_detay": {
+     "islem": 0.936,
+     "kosul": 0.476,
+     "sure": 0.222,
+     "tutar_oran": 0.65,
+     "yukumluluk": 0.667,
+     "hak_yetki": 0.595,
+     "kisitlama_yasak": 0.133,
+     "sonuc": 0.857
+    }
+   },
+   "V2.8": {
+    "cikti": 15,
+    "SARI": 32.164173004110715,
+    "KBKO": 0.21296296296296297,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.3129251700680272,
+    "madde_chrF": 0.09112250845213485,
+    "atesman": 22.0059371574937,
+    "V1_SARI": 29.837523730615818,
+    "baslik_F1_detay": {
+     "islem": 0.085,
+     "kosul": 0.286,
+     "sure": 0.421,
+     "tutar_oran": 0.286,
+     "yukumluluk": 0.091,
+     "hak_yetki": 0.526,
+     "kisitlama_yasak": 0.5,
+     "sonuc": 0.367
+    }
+   },
+   "V2.9": {
+    "cikti": 44,
+    "SARI": 50.417507727082636,
+    "KBKO": 0.8888888888888888,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.7761194029850746,
+    "madde_chrF": 0.35055422293707783,
+    "atesman": 25.231198371060945,
+    "V1_SARI": 52.30593051859949,
+    "baslik_F1_detay": {
+     "islem": 0.899,
+     "kosul": 0.847,
+     "sure": 0.8,
+     "tutar_oran": 0.667,
+     "yukumluluk": 0.75,
+     "hak_yetki": 0.679,
+     "kisitlama_yasak": 0.3,
+     "sonuc": 0.805
+    }
+   },
+   "Nihai": {
+    "cikti": 44,
+    "SARI": 50.417507727082636,
+    "KBKO": 0.8888888888888888,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.7744680851063831,
+    "madde_chrF": 0.35054022574989796,
+    "atesman": 25.231198371060945,
+    "V1_SARI": 52.30593051859949,
+    "baslik_F1_detay": {
+     "islem": 0.899,
+     "kosul": 0.847,
+     "sure": 0.786,
+     "tutar_oran": 0.667,
+     "yukumluluk": 0.75,
+     "hak_yetki": 0.679,
+     "kisitlama_yasak": 0.3,
+     "sonuc": 0.805
+    }
+   }
+  },
+  "bootstrap_%95": {
+   "Nihai - E3_ham SARI": [
+    -3.026701109636491,
+    -7.003324982691467,
+    0.133739833262581
+   ],
+   "Nihai - E3_ham madde_chrF": [
+    0.08159484550082702,
+    0.02062696562922328,
+    0.1432565656911295
+   ],
+   "Nihai - V2.8 SARI": [
+    18.25333472297192,
+    12.794436223416831,
+    24.072548149919843
+   ],
+   "Nihai - V2.8 madde_chrF": [
+    0.25941771729776286,
+    0.17434908767074073,
+    0.3392905631737791
+   ]
+  },
+  "V2.9'dan_farkli_kayit": [
+   273
+  ],
+  "temel": {
+   "kopya": 18.45437502045863,
+   "atesman_kaynak": 16.87727010702522,
+   "atesman_referans": 25.526683871671683
+  },
+  "kol_a_16": {
+   "K0": {
+    "cikti": 14,
+    "SARI": 51.55521430847583,
+    "KBKO": 1.0,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.8354430379746836,
+    "madde_chrF": 0.36487244634076055,
+    "atesman": 32.6914523949486,
+    "V1_SARI": 53.9318414162381
+   },
+   "A": {
+    "cikti": 14,
+    "SARI": 48.65766852947794,
+    "KBKO": 0.875,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.8129032258064517,
+    "madde_chrF": 0.3399638451676018,
+    "atesman": 32.4807087163651,
+    "V1_SARI": 53.19358567559699
+   },
+   "karar": {
+    "UYARI": "Yapay zeka okumasi, kesifsel",
+    "K0": {
+     "33": null,
+     "43": 0,
+     "44": 1,
+     "73": 0,
+     "81": 0,
+     "98": 1,
+     "101": 0,
+     "109": 1,
+     "121": 0,
+     "126": 2,
+     "127": 2,
+     "155": 0,
+     "198": 0,
+     "199": 0,
+     "219": null,
+     "273": 1
+    },
+    "A": {
+     "33": 0,
+     "43": 0,
+     "44": 1,
+     "73": 0,
+     "81": 1,
+     "98": null,
+     "101": 0,
+     "109": 2,
+     "121": 0,
+     "126": 2,
+     "127": 1,
+     "155": 0,
+     "198": 2,
+     "199": 0,
+     "219": null,
+     "273": 1
+    },
+    "n": 16,
+    "duzelen": 2,
+    "bozulan": 1,
+    "ciktisiz_K0_A": [
+     2,
+     2
+    ],
+    "secim": "K0"
+   }
+  },
+  "sure_sn_K0_16": {
+   "medyan": 64.85,
+   "en_uzun": 395.3
+  }
+ },
+ "yapay_zeka_val": {
+  "tur": "Yapay zeka (ChatGPT metin, Claude kritik bilgi); insan degerlendirmesi degildir",
+  "sistemler": {
+   "E3_ham": {
+    "n": 50,
+    "cikti_yok": 1,
+    "kabul_kati": 15,
+    "kabul_kati_oran": 0.3,
+    "ga95": [
+     0.18,
+     0.44
+    ],
+    "kabul_esnek": 16,
+    "agir_anlam_hatasi": 33,
+    "sunulanlarda_kati_oran": 0.306,
+    "boyut_hatasi": {
+     "Taraf": 17,
+     "Yetki": 7,
+     "Yükümlülük": 15,
+     "Koşul": 21,
+     "İstisna": 7,
+     "Sayısal bilgi": 1
+    },
+    "en_agir_hata": {
+     "Taraf": 16,
+     "Eksik hüküm": 2,
+     "Yükümlülük": 3,
+     "Koşul": 8,
+     "Uydurma": 2,
+     "Diğer": 1,
+     "Sayı": 1,
+     "Yetki": 1
+    },
+    "sadelik": 2.73,
+    "akicilik": 3.14,
+    "kritik": {
+     "dogru_2": 15,
+     "tam_2": 14,
+     "ikisi_de_2": 9,
+     "payda": 50,
+     "uydurma": 9
+    }
+   },
+   "V2.8": {
+    "n": 50,
+    "cikti_yok": 35,
+    "kabul_kati": 14,
+    "kabul_kati_oran": 0.28,
+    "ga95": [
+     0.16,
+     0.4
+    ],
+    "kabul_esnek": 15,
+    "agir_anlam_hatasi": 0,
+    "sunulanlarda_kati_oran": 0.933,
+    "boyut_hatasi": {
+     "Taraf": 0,
+     "Yetki": 0,
+     "Yükümlülük": 0,
+     "Koşul": 0,
+     "İstisna": 0,
+     "Sayısal bilgi": 0
+    },
+    "en_agir_hata": {
+     "Diğer": 1
+    },
+    "sadelik": 1.07,
+    "akicilik": 3.13,
+    "kritik": {
+     "dogru_2": 14,
+     "tam_2": 11,
+     "ikisi_de_2": 11,
+     "payda": 50,
+     "uydurma": 0
+    }
+   },
+   "V2.9": {
+    "n": 50,
+    "cikti_yok": 6,
+    "kabul_kati": 16,
+    "kabul_kati_oran": 0.32,
+    "ga95": [
+     0.2,
+     0.44
+    ],
+    "kabul_esnek": 17,
+    "agir_anlam_hatasi": 27,
+    "sunulanlarda_kati_oran": 0.364,
+    "boyut_hatasi": {
+     "Taraf": 13,
+     "Yetki": 4,
+     "Yükümlülük": 14,
+     "Koşul": 15,
+     "İstisna": 2,
+     "Sayısal bilgi": 1
+    },
+    "en_agir_hata": {
+     "Taraf": 13,
+     "Eksik hüküm": 1,
+     "Yükümlülük": 4,
+     "Koşul": 6,
+     "Uydurma": 2,
+     "Diğer": 1,
+     "Sayı": 1
+    },
+    "sadelik": 2.73,
+    "akicilik": 3.14,
+    "kritik": {
+     "dogru_2": 17,
+     "tam_2": 36,
+     "ikisi_de_2": 16,
+     "payda": 50,
+     "uydurma": 6
+    }
+   },
+   "eslestirilmis": {
+    "V2.8 - E3_ham": {
+     "kazanc": 11,
+     "kayip": 12,
+     "p": 1
+    },
+    "V2.9 - E3_ham": {
+     "kazanc": 2,
+     "kayip": 1,
+     "p": 1
+    },
+    "V2.9 - V2.8": {
+     "kazanc": 12,
+     "kayip": 10,
+     "p": 0.8318
+    }
+   }
+  },
+  "teknik_durum_agir_hata": {
+   "GECTI": {
+    "n": 29,
+    "agir_hata": 20
+   },
+   "UYARILI": {
+    "n": 15,
+    "agir_hata": 7
+   }
+  }
+ },
+ "test_gecmis": {
+  "n": 48,
+  "veri": "test (gecmiste goruldu, bagimsiz kanit degildir)",
+  "not": "Nihai motor bu kumede calistirilmadi.",
+  "sistemler": {
+   "A_MEVCUT": {
+    "cikti": 44,
+    "SARI": 48.82095588152794,
+    "KBKO": 0.875,
+    "uydurma_sayi": 1,
+    "baslik_F1": 0.7298578199052131,
+    "madde_chrF": 0.3304278498222187,
+    "atesman": 24.475193003644033,
+    "V1_SARI": 47.44981219542852
+   },
+   "B_E3": {
+    "cikti": 45,
+    "SARI": 51.21746156437382,
+    "KBKO": 0.85,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.6502732240437158,
+    "madde_chrF": 0.25420854322563824,
+    "atesman": 22.11254403784492,
+    "V1_SARI": 50.90574372792952
+   },
+   "C_HIBRIT_V28": {
+    "cikti": 14,
+    "SARI": 28.99984486357903,
+    "KBKO": 0.375,
+    "uydurma_sayi": 0,
+    "baslik_F1": 0.2943396226415095,
+    "madde_chrF": 0.09081900813735848,
+    "atesman": -0.5374426563950016,
+    "V1_SARI": 26.99942799704561
+   }
+  }
+ }
+}

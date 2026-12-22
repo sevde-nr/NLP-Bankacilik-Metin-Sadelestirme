@@ -1,0 +1,10 @@
+﻿Metrik;Neden
+İnsan değerlendirmesine dayalı accuracy, kappa;"İnsan puanı yok; kapsam dışı bırakıldı"
+Nihai motorun bağımsız test sonucu;"Görülmemiş test verisi yok; mevcut testte de çalıştırılmadı"
+E1 ve E2 için 50 kayıtlık accuracy, F1, SARI;"Yalnız 16 pilot kaydında çıktı üretilmiş; yeni üretim yapılmadı"
+V2.6 ve V2.7 için anlam doğruluğu;Karşılaştırılabilir okuma puanı kaydedilmemiş
+V2 çıktıları için standart BERTScore (mBERT);"bert-base-multilingual-cased proje önbelleğinde yok; indirilmedi. Yerine projedeki mDeBERTa ile yerel uyarlama verildi"
+Madde düzeyinde TP, FP, FN;"Çıktı ve referans maddeleri arasında elle eşleme yok; başlık düzeyi, madde chrF ve YZ puanı kullanıldı"
+Nihai motorun tepe GPU belleği;"Koşu sırasında kaydedilmemiş; yalnız ham model ölçümleri var"
+Eğitim süresi ve eğitim GPU belleği;Eğitim günlüklerinde kayıt yok
+Standart araçla doğrulanmış SARI;Yerel uygulama EASSE ile karşılaştırılmadı

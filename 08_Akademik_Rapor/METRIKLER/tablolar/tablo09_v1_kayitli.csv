@@ -1,0 +1,7 @@
+﻿Sistem;Geçerli JSON;SARI (V1 tanımı);BERTScore (mBERT);KBKO (kayıt ort.);F1 mikro;Madde chrF
+Eğitimsiz, birkaç örnekli;0,875;35,0;0,698;0,889;0,694;0,199
+V1 LoRA, verinin %25'i;0,646;36,7;0,517;0,806;0,562;0,199
+V1 LoRA, verinin %50'si;0,938;47,1;0,761;0,910;0,687;0,334
+V1 LoRA, verinin %75'i;0,958;49,6;0,787;0,896;0,762;0,356
+V1 LoRA, tüm veri;0,938;49,3;0,769;0,948;0,726;0,356
+V1 LoRA + anlam koruma;1,000;51,0;0,815;0,990;0,758;0,391

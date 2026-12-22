@@ -1,0 +1,180 @@
+{
+  "olcut": "Anlam korunan >= 11/15",
+  "ozet": {
+    "e1": {
+      "anlam_korunan": "4/15",
+      "K": 4,
+      "H": 10,
+      "Y": 1,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 3,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 8,
+        "RED": 7
+      },
+      "K_iken_RED": 0,
+      "H_iken_ONAY": 0
+    },
+    "mevcut": {
+      "anlam_korunan": "1/15",
+      "K": 1,
+      "H": 14,
+      "Y": 0,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 1,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 12,
+        "RED": 3
+      },
+      "K_iken_RED": 1,
+      "H_iken_ONAY": 0
+    },
+    "e2": {
+      "anlam_korunan": "5/15",
+      "K": 5,
+      "H": 10,
+      "Y": 0,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 4,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 12,
+        "RED": 3
+      },
+      "K_iken_RED": 2,
+      "H_iken_ONAY": 0
+    },
+    "e3": {
+      "anlam_korunan": "6/15",
+      "K": 6,
+      "H": 9,
+      "Y": 0,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 5,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 13,
+        "RED": 2
+      },
+      "K_iken_RED": 0,
+      "H_iken_ONAY": 0
+    }
+  },
+  "kayit_kararlari": {
+    "1": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "33": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "44": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "73": {
+      "e1": "K",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "K"
+    },
+    "89": {
+      "e1": "K",
+      "mevcut": "H",
+      "e2": "K",
+      "e3": "H"
+    },
+    "118": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "K",
+      "e3": "K"
+    },
+    "126": {
+      "e1": "K",
+      "mevcut": "K",
+      "e2": "K",
+      "e3": "K"
+    },
+    "157": {
+      "e1": "K",
+      "mevcut": "H",
+      "e2": "K",
+      "e3": "K"
+    },
+    "182": {
+      "e1": "Y",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "198": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "199": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "200": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "205": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "H"
+    },
+    "273": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "K",
+      "e3": "K"
+    },
+    "279": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H",
+      "e3": "K"
+    }
+  },
+  "okuyucu": "ChatGPT (AI; bagimsiz hukuk uzmani degil)",
+  "notlar": {
+    "33": "Tüm önceki şartların gerçekleşmesi koşulu dört çıktıda da yok; B/C/D ayrıca hak sahibini değiştiriyor veya çelişkili veriyor.",
+    "198": "A tahsil yetkisini şirkete veriyor; B aile acentesi ekliyor; C müşteriye tahsil yetkisi veriyor; D acente değişikliği ve aylık ödeme ekliyor.",
+    "182": "A kartı veren tarafı tersine çeviriyor; B kesilmiş JSON; C zorunluluğu kesinleştiriyor ve tarafı değiştiriyor; D zorunda kalabilme anlamını salt yetkiye dönüştürüyor.",
+    "199": "A/C iade dışı bedelleri iade kapsamına alıyor; B ödeme yönünü tersine çeviriyor; D iade ve talep yükümlülüğünü müşteriye veriyor.",
+    "89": "A yalnızca şartını ve mevduat niteliğini kaybediyor; B kapsam ve BHS ilişkisi birlikte korunuyor; C yüzde 50 uyduruyor; D bozuk sözcüğe rağmen kapsam, BHS ilişkisi ve tamamlayıcı hükümler anlaşılır.",
+    "126": "İki aylık asgari bildirim, bildirim kanalı ve istisnalar dört çıktıda bağlam içinde korunuyor; B son cümlesi istisna bağlamında okunuyor.",
+    "118": "A/B faiz tavanı ve iki ödeme senaryosunu koruyor; C TCMB tavanını kaybediyor; D kritik bilgide TCMB akdi faizi belirliyormuş gibi ifade ediyor.",
+    "157": "A/C/D kart kapsamı, kanallar, dönem ve yıllık limit sade metinde korunuyor; B uygun kart türlerini atlıyor. D kritik özette yıllık limit yok ama sade metinde mevcut.",
+    "1": "A/C/D her krediye ayrı ayrı uygulanma kapsamını atlıyor; A/C ayrıca talep/onay tarafını belirsizleştiriyor; B yabancı dil ve eksik sade metin nedeniyle anlam hatalı ancak kısmen okunabilir.",
+    "73": "A gecikme faizinin başlangıcını ve türünü atlıyor, yetkiyi müşteriye veriyor; B/C temel şart ve sonuçları koruyor; D kesin muacceliyeti ihtimale çeviriyor.",
+    "273": "A/C talep ve mutabakatı birlikte şart koşuyor, kur ve kanalları koruyor; B kanal ve ücret bilgisini atlıyor; D kritik bilgide mutabakat yokken başka para birimine izin veriyor. A/C mutabakat ifadesi dilsel olarak kusurlu.",
+    "200": "Dört çıktı da bankanın tahsil yetkisini müşteriye kaydırıyor; C maliyet sınırını da atlıyor.",
+    "205": "A/D ihbar yönü ve bilme koşulunu değiştiriyor; B başka kişiye ait olmayı başka kişiden gelme olarak veriyor ve iade yetkisini eksiltiyor; C muvafakat ve düzeltme yetkisini bozuyor.",
+    "279": "A/C/D istisnada bulunmayı cayma koşulu yaparak çelişki oluşturuyor; B süre, kanallar, cezasızlık ve istisnaları koruyor.",
+    "44": "A/B/D kredili mevduat hesabı niteliğini atlıyor; A ayrıca münhasırlığı zayıflatıyor; C limit belirleme anını belirleme sonrasına taşıyor ve okul ücretinin belirlenme ölçütünü atlıyor."
+  },
+  "sinirlar": [
+    "Pilot gelistirme verisidir; bagimsiz test degildir.",
+    "n=15; tek okuyucu; hukukcu incelemesi degildir.",
+    "Mevcut, E1 ve E2 onceki uretimleri yeniden kullanildi."
+  ]
+}

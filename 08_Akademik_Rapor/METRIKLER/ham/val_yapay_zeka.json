@@ -1,0 +1,196 @@
+{
+ "UYARI": "Yapay zeka degerlendirmesi; insan degerlendirmesi degildir",
+ "sistemler": {
+  "E3_ham": {
+   "n": 50,
+   "sunulan": 49,
+   "tam_dogru": 15,
+   "accuracy_tum": 0.3,
+   "accuracy_ga95": [
+    0.1910338908960936,
+    0.4375061227736339
+   ],
+   "accuracy_sunulan": 0.30612244897959184,
+   "agir_hata": 33,
+   "agir_hata_orani_tum": 0.66,
+   "agir_hata_orani_sunulan": 0.673469387755102,
+   "agir_hata_sunulan_ga95": [
+    0.5337894368740628,
+    0.7879267867073578
+   ],
+   "boyut_hatasi": {
+    "Taraf": 17,
+    "Yetki": 7,
+    "Yükümlülük": 15,
+    "Koşul": 21,
+    "İstisna": 7,
+    "Sayısal bilgi": 1
+   },
+   "sadelik": 2.7346938775510203,
+   "akicilik": 3.142857142857143,
+   "kritik": {
+    "puanlanan": 49,
+    "dogru": 15,
+    "eksiksiz": 14,
+    "ikisi": 9,
+    "dogruluk_dagilimi": {
+     "0": 19,
+     "1": 15,
+     "2": 15
+    },
+    "tamlik_dagilimi": {
+     "0": 11,
+     "1": 24,
+     "2": 14
+    },
+    "uydurma": 9,
+    "yanlis_madde": 54
+   }
+  },
+  "V2.8": {
+   "n": 50,
+   "sunulan": 15,
+   "tam_dogru": 14,
+   "accuracy_tum": 0.28,
+   "accuracy_ga95": [
+    0.17474014357680362,
+    0.4166538714598967
+   ],
+   "accuracy_sunulan": 0.9333333333333333,
+   "agir_hata": 0,
+   "agir_hata_orani_tum": 0.0,
+   "agir_hata_orani_sunulan": 0.0,
+   "agir_hata_sunulan_ga95": [
+    -1.3877787807814457e-17,
+    0.20388926630434784
+   ],
+   "boyut_hatasi": {
+    "Taraf": 0,
+    "Yetki": 0,
+    "Yükümlülük": 0,
+    "Koşul": 0,
+    "İstisna": 0,
+    "Sayısal bilgi": 0
+   },
+   "sadelik": 1.0666666666666667,
+   "akicilik": 3.1333333333333333,
+   "kritik": {
+    "puanlanan": 15,
+    "dogru": 14,
+    "eksiksiz": 11,
+    "ikisi": 11,
+    "dogruluk_dagilimi": {
+     "0": 1,
+     "1": 0,
+     "2": 14
+    },
+    "tamlik_dagilimi": {
+     "0": 2,
+     "1": 2,
+     "2": 11
+    },
+    "uydurma": 0,
+    "yanlis_madde": 0
+   }
+  },
+  "V2.9": {
+   "n": 50,
+   "sunulan": 44,
+   "tam_dogru": 16,
+   "accuracy_tum": 0.32,
+   "accuracy_ga95": [
+    0.20758044093999403,
+    0.45810557136276076
+   ],
+   "accuracy_sunulan": 0.36363636363636365,
+   "agir_hata": 27,
+   "agir_hata_orani_tum": 0.54,
+   "agir_hata_orani_sunulan": 0.6136363636363636,
+   "agir_hata_sunulan_ga95": [
+    0.46623309846201666,
+    0.7427900111329802
+   ],
+   "boyut_hatasi": {
+    "Taraf": 13,
+    "Yetki": 4,
+    "Yükümlülük": 14,
+    "Koşul": 15,
+    "İstisna": 2,
+    "Sayısal bilgi": 1
+   },
+   "sadelik": 2.727272727272727,
+   "akicilik": 3.1363636363636362,
+   "kritik": {
+    "puanlanan": 44,
+    "dogru": 17,
+    "eksiksiz": 36,
+    "ikisi": 16,
+    "dogruluk_dagilimi": {
+     "0": 13,
+     "1": 14,
+     "2": 17
+    },
+    "tamlik_dagilimi": {
+     "0": 2,
+     "1": 6,
+     "2": 36
+    },
+    "uydurma": 6,
+    "yanlis_madde": 40
+   }
+  },
+  "Nihai": {
+   "n": 50,
+   "sunulan": 44,
+   "tam_dogru": 16,
+   "accuracy_tum": 0.32,
+   "accuracy_ga95": [
+    0.20758044093999403,
+    0.45810557136276076
+   ],
+   "accuracy_sunulan": 0.36363636363636365,
+   "agir_hata": 27,
+   "agir_hata_orani_tum": 0.54,
+   "agir_hata_orani_sunulan": 0.6136363636363636,
+   "agir_hata_sunulan_ga95": [
+    0.46623309846201666,
+    0.7427900111329802
+   ],
+   "boyut_hatasi": {
+    "Taraf": 13,
+    "Yetki": 4,
+    "Yükümlülük": 14,
+    "Koşul": 15,
+    "İstisna": 2,
+    "Sayısal bilgi": 1
+   },
+   "sadelik": 2.727272727272727,
+   "akicilik": 3.1363636363636362,
+   "kritik": {
+    "puanlanan": 44,
+    "dogru": 17,
+    "eksiksiz": 37,
+    "ikisi": 17,
+    "dogruluk_dagilimi": {
+     "0": 13,
+     "1": 14,
+     "2": 17
+    },
+    "tamlik_dagilimi": {
+     "0": 2,
+     "1": 5,
+     "2": 37
+    },
+    "uydurma": 6,
+    "yanlis_madde": 40
+   }
+  }
+ },
+ "kayit_273": {
+  "Doğruluk (0-2)": 2,
+  "Tamlık (0-2)": 2,
+  "Yanlış madde sayısı": 0,
+  "Uydurma var mı": "H",
+  "Not": "V2.9'da eksik olan kur hükmü eklenmiş; Süre başlığında yer alıyor (referans: Tutar/oran). Diğer maddeler V2.9 puanındaki ölçütle aynı kabul edildi."
+ }
+}

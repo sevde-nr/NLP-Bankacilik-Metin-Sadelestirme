@@ -1,0 +1,215 @@
+{
+ "deney": "E1: Qwen2.5-3B QLoRA (NF4), veri v1, ücretsiz Colab T4",
+ "durum": "KAPANDI 2026-12-19; ölçüt karşılanmadı",
+ "olcut": "Önceden sabit: 303 hariç 15 pilot kaydında en az 11 anlam korunan",
+ "kayip": {
+  "e1_yerel_nf4": 0.5359,
+  "e1_colab": 0.5359,
+  "mevcut_yerel_nf4": 0.5726,
+  "adaptorsuz": 0.8912,
+  "kayit_bazinda_e1_dusuk": "49/50",
+  "token_dogrulugu": {
+   "e1": 0.86,
+   "adaptorsuz": 0.7993
+  }
+ },
+ "otomatik_15_16": {
+  "1_nf4": {
+   "SARI": 52.16,
+   "KBKO": 0.99,
+   "json_gecerli": 15,
+   "kesilen": 1,
+   "kararlar": {
+    "RED": 7,
+    "INCELEME": 9
+   },
+   "sayisal_gecti": 15,
+   "hukuki_gecti": 11,
+   "bozuk_kopya": 3,
+   "yabanci_kelime_sade": 5,
+   "uretim_sn_toplam": 663.9,
+   "gpu_peak_gb": 2.644
+  },
+  "evcut": {
+   "SARI": 48.09,
+   "KBKO": 0.875,
+   "json_gecerli": 15,
+   "kesilen": 1,
+   "kararlar": {
+    "INCELEME": 12,
+    "RED": 4
+   },
+   "sayisal_gecti": 15,
+   "hukuki_gecti": 10,
+   "bozuk_kopya": 5,
+   "yabanci_kelime_sade": 9,
+   "uretim_sn_toplam": 411.7,
+   "gpu_peak_gb": 2.644
+  }
+ },
+ "anlam_15": {
+  "butunsel_kor": {
+   "e1": "4/15 (+1 Y)",
+   "mevcut": "1/15",
+   "aciklama": "Kör okuma. Sade metin + kritik bilgi; kritik bilgide kaynakla çelişen ifade H."
+  },
+  "sade_metin_kor_degil": {
+   "e1": "7/15",
+   "mevcut": "4/15",
+   "aciklama": "Önceki deneyle karşılaştırılabilir ölçü. Kararlar körleme sırasında yazılan notlardan, anahtar açıldıktan sonra türetildi; KÖR DEĞİLDİR.",
+   "mevcut_onceki_okumayla": {
+    "onceki_K": 5,
+    "sade_metin_uyumu": 14,
+    "farkli": {
+     "182": [
+      "K",
+      "H"
+     ]
+    }
+   }
+  },
+  "gercek_sadelestirme": {
+   "tanim": "anlam korunan ve kaynakla kelime dizisi benzerliği < 0,95 (eski hesabın birebir aynısı değil)",
+   "sade_metin": {
+    "e1": "5/15",
+    "mevcut": "2/15"
+   },
+   "butunsel": {
+    "e1": "3/15",
+    "mevcut": "1/15"
+   },
+   "kaynak_benzerligi_ort": {
+    "e1": 0.722,
+    "mevcut": 0.677,
+    "val_referans": 0.57
+   }
+  },
+  "kayit_bazinda": {
+   "sade_metin": {
+    "1": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "33": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "44": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "73": {
+     "e1": "K",
+     "mevcut": "H"
+    },
+    "89": {
+     "e1": "K",
+     "mevcut": "H"
+    },
+    "118": {
+     "e1": "H",
+     "mevcut": "K"
+    },
+    "126": {
+     "e1": "K",
+     "mevcut": "K"
+    },
+    "157": {
+     "e1": "K",
+     "mevcut": "H"
+    },
+    "182": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "198": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "199": {
+     "e1": "K",
+     "mevcut": "K"
+    },
+    "200": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "205": {
+     "e1": "H",
+     "mevcut": "H"
+    },
+    "273": {
+     "e1": "K",
+     "mevcut": "H"
+    },
+    "279": {
+     "e1": "K",
+     "mevcut": "K"
+    }
+   },
+   "benzerlik": {
+    "e1": {
+     "1": 0.304,
+     "33": 0.688,
+     "44": 0.822,
+     "73": 0.947,
+     "89": 0.706,
+     "118": 0.784,
+     "126": 0.712,
+     "157": 0.978,
+     "182": 0.557,
+     "198": 0.56,
+     "199": 0.811,
+     "200": 0.695,
+     "205": 0.754,
+     "273": 0.56,
+     "279": 0.954
+    },
+    "mevcut": {
+     "1": 0.373,
+     "33": 0.756,
+     "44": 0.831,
+     "73": 0.672,
+     "89": 0.538,
+     "118": 0.917,
+     "126": 0.528,
+     "157": 0.899,
+     "182": 0.526,
+     "198": 0.338,
+     "199": 0.954,
+     "200": 0.597,
+     "205": 0.667,
+     "273": 0.567,
+     "279": 0.993
+    }
+   }
+  },
+  "notlar": {
+   "279": "A,B: H yalnizca kritik bilgi (ters kosul)",
+   "199": "A,B: H yalnizca kritik bilgi (iade istisnasi ters)",
+   "273": "B: H yalnizca kritik bilgi (ters kosul); A: hukum dusmus",
+   "118": "B: H yalnizca kritik bilgi (TCMB faizi belirler)",
+   "182": "B: Y (kesik, ayristirilamadi); sade metin A ile ayni zorunluluk->yetki kaymasi"
+  }
+ },
+ "sistematik_hatalar": {
+  "taraf_ters": "200 (iki model: tahsil yetkisi müşteriye), 205 (iki model: ihbarı banka değil müşteri tarafı gönderiyor), 33 (e1 kritik: hapis/takas hakkı kefile), 1 (mevcut: talep/onay bankaya), 198 (iki model: bilgiyi müşteri sunuyor)",
+  "kip_kaymasi": "182 (iki model: 'zorunda kalabilir' -> 'yetki'), 73 (mevcut: 'kılacaktır' -> 'kılabilir'), 33 (e1: 'kullanabiliriz' -> 'kullanılır'), 279 (iki model kritik: hak -> 'kullanılabilmelidir')",
+  "kosul_istisna_ters": "273 (mevcut kritik), 279 (iki model kritik), 199 (iki model kritik: KKDF/BSMV iadeye dahil), 44 (mevcut: 'belirlenirken' -> 'belirlendikten sonra'), 198 (e1: koşul değişmiş)",
+  "kapsam_niteleyici_dusmesi": "44 (e1: 'sadece'), 89 (mevcut: 'yalnızca'), 157 (mevcut: kart kapsamı), 118 (e1: TCMB üst sınırı), 200 (mevcut: 'maliyeti kadar')",
+  "hukum_dusmesi": "273 (mevcut: işlem kanalları), 73 (mevcut: gecikme faizi), 44 (iki model), 33 (iki model: başlangıç koşulu)",
+  "bicim": "Neredeyse kopya çıktılar (157, 279 > 0,95); 1 (mevcut: Çince karakter); 182 (e1: kritik bilgi tekrar döngüsü, kesik, geçersiz JSON); uydurma kelimeler ('dahildinizden', 'yasradan', 'masrufiyet')",
+  "kritik_bilgi": "Sade metni doğru olan 5 çıktıda kritik bilgi koşulu veya istisnayı tersine çevirdi."
+ },
+ "yorum": "E1 kayıpta açık iyileşme (49/50 kayıtta daha düşük) ve anlamda sınırlı iyileşme (sade 7/15 vs 4/15) verdi; hatalar ağırlıkla taraf, kip, koşul/istisna yönü ve kapsam niteleyicileri. Bu bulgular E2 veri önceliklerini belirler.",
+ "sinirlar": [
+  "Pilot kayıtları val'dendir ve geliştirmede kullanıldı; bağımsız test değildir.",
+  "n=15; istatistiksel anlamlılık iddia edilmez.",
+  "Tek okuyucu (Claude); hukukçu değerlendirmesi değildir.",
+  "Sade metin ölçüsü kör değildir.",
+  "Bütünsel ölçüt önceki okumadan katıdır (kritik bilgi çelişkisi H); önceki 5/15 ile doğrudan karşılaştırılmaz.",
+  "Val loss iyileşmesi anlam doğruluğuna orantılı yansımadı.",
+  "E1 eğitim verisi v1'dir; veri hataları modele aktarılmış olabilir.",
+  "Üretim ayarı tek (NF4, ceza 1,05, few-shot yok); başka ayarlar ölçülmedi."
+ ]
+}

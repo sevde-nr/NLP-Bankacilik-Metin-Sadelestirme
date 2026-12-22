@@ -1,0 +1,61 @@
+{
+  "uyari": "Hata etiketleri yapay zeka on okumasidir.",
+  "val_agir_hata": {
+    "biz_anlatimi": {
+      "var": [
+        13,
+        18
+      ],
+      "yok": [
+        12,
+        31
+      ]
+    },
+    "uzun_80+_kelime": {
+      "var": [
+        7,
+        14
+      ],
+      "yok": [
+        18,
+        35
+      ]
+    },
+    "yetki_ebilir": {
+      "var": [
+        16,
+        24
+      ],
+      "yok": [
+        9,
+        25
+      ]
+    }
+  },
+  "train": {
+    "biz_anlatimi": [
+      93,
+      530
+    ],
+    "uzun_80+_kelime": [
+      164,
+      530
+    ],
+    "yetki_ebilir": [
+      262,
+      530
+    ],
+    "biz_kaynakta_referansta_kalan": [
+      3,
+      93
+    ],
+    "referansta_taraf_uyumsuz": [
+      19,
+      530
+    ]
+  },
+  "dpo_yapay_zit_cift": {
+    "en_az_bir_bozma_uretilebilen_train": 475,
+    "toplam_bozma": 1221
+  }
+}

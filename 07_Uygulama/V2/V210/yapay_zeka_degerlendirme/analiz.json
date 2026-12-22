@@ -1,0 +1,152 @@
+{
+ "UYARI": "Yapay zeka degerlendirmesi; insan degerlendirmesi degildir. Insanlar arasi kappa kapsam disidir.",
+ "analiz_eslemesi": {
+  "Süre": "Sayı",
+  "Anlam": "Diğer",
+  "Eksik bilgi": "Eksik hüküm",
+  "Mevzuat adı": "Diğer"
+ },
+ "sistemler": {
+  "E3_ham": {
+   "n": 50,
+   "cikti_yok": 1,
+   "kabul_kati": 15,
+   "kabul_kati_oran": 0.3,
+   "ga95": [
+    0.18,
+    0.44
+   ],
+   "kabul_esnek": 16,
+   "agir_anlam_hatasi": 33,
+   "sunulanlarda_kati_oran": 0.306,
+   "boyut_hatasi": {
+    "Taraf": 17,
+    "Yetki": 7,
+    "Yükümlülük": 15,
+    "Koşul": 21,
+    "İstisna": 7,
+    "Sayısal bilgi": 1
+   },
+   "en_agir_hata": {
+    "Taraf": 16,
+    "Eksik hüküm": 2,
+    "Yükümlülük": 3,
+    "Koşul": 8,
+    "Uydurma": 2,
+    "Diğer": 1,
+    "Sayı": 1,
+    "Yetki": 1
+   },
+   "sadelik": 2.73,
+   "akicilik": 3.14,
+   "kritik": {
+    "dogru_2": 15,
+    "tam_2": 14,
+    "ikisi_de_2": 9,
+    "payda": 50,
+    "uydurma": 9
+   }
+  },
+  "V2.8": {
+   "n": 50,
+   "cikti_yok": 35,
+   "kabul_kati": 14,
+   "kabul_kati_oran": 0.28,
+   "ga95": [
+    0.16,
+    0.4
+   ],
+   "kabul_esnek": 15,
+   "agir_anlam_hatasi": 0,
+   "sunulanlarda_kati_oran": 0.933,
+   "boyut_hatasi": {
+    "Taraf": 0,
+    "Yetki": 0,
+    "Yükümlülük": 0,
+    "Koşul": 0,
+    "İstisna": 0,
+    "Sayısal bilgi": 0
+   },
+   "en_agir_hata": {
+    "Diğer": 1
+   },
+   "sadelik": 1.07,
+   "akicilik": 3.13,
+   "kritik": {
+    "dogru_2": 14,
+    "tam_2": 11,
+    "ikisi_de_2": 11,
+    "payda": 50,
+    "uydurma": 0
+   }
+  },
+  "V2.9": {
+   "n": 50,
+   "cikti_yok": 6,
+   "kabul_kati": 16,
+   "kabul_kati_oran": 0.32,
+   "ga95": [
+    0.2,
+    0.44
+   ],
+   "kabul_esnek": 17,
+   "agir_anlam_hatasi": 27,
+   "sunulanlarda_kati_oran": 0.364,
+   "boyut_hatasi": {
+    "Taraf": 13,
+    "Yetki": 4,
+    "Yükümlülük": 14,
+    "Koşul": 15,
+    "İstisna": 2,
+    "Sayısal bilgi": 1
+   },
+   "en_agir_hata": {
+    "Taraf": 13,
+    "Eksik hüküm": 1,
+    "Yükümlülük": 4,
+    "Koşul": 6,
+    "Uydurma": 2,
+    "Diğer": 1,
+    "Sayı": 1
+   },
+   "sadelik": 2.73,
+   "akicilik": 3.14,
+   "kritik": {
+    "dogru_2": 17,
+    "tam_2": 36,
+    "ikisi_de_2": 16,
+    "payda": 50,
+    "uydurma": 6
+   }
+  },
+  "eslestirilmis": {
+   "V2.8 - E3_ham": {
+    "kazanc": 11,
+    "kayip": 12,
+    "p": 1
+   },
+   "V2.9 - E3_ham": {
+    "kazanc": 2,
+    "kayip": 1,
+    "p": 1
+   },
+   "V2.9 - V2.8": {
+    "kazanc": 12,
+    "kayip": 10,
+    "p": 0.8318
+   }
+  }
+ },
+ "yapay_zeka_tutarliligi_69": {
+  "aciklama": "ChatGPT ile Claude on okumasi; insan uyumu degildir",
+  "agir_hata_ayni_karar": 60,
+  "capraz_chatgpt_claude": {
+   "0/0": 27,
+   "0/1": 6,
+   "0/2": 3,
+   "1/1": 2,
+   "2/1": 6,
+   "2/2": 25
+  }
+ }
+}

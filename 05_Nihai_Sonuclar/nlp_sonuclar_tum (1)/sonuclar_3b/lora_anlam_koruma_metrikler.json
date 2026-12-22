@@ -1,0 +1,26 @@
+{
+  "n": 48,
+  "SARI": 50.96304627321197,
+  "KBKO": 0.9895833333333334,
+  "KBKO_tam_korunan_oran": 0.9791666666666666,
+  "uydurma_orani": 0.0,
+  "Atesman_orijinal": 16.153998536863895,
+  "Atesman_altin_sade": 25.218795238730703,
+  "Atesman_tahmin": 21.015566630187188,
+  "json_gecerlilik": 1.0,
+  "baslik_P": 0.7381974248927039,
+  "baslik_R": 0.7782805429864253,
+  "baslik_F1": 0.7577092511013215,
+  "baslik_F1_detay": {
+    "islem": 0.979,
+    "kosul": 0.968,
+    "sure": 0.766,
+    "tutar_oran": 0.531,
+    "yukumluluk": 0.488,
+    "hak_yetki": 0.235,
+    "kisitlama_yasak": 0.0,
+    "sonuc": 0.867
+  },
+  "madde_chrF": 0.3914891667437275,
+  "BERTScore_F1": 0.8149070143699646
+}

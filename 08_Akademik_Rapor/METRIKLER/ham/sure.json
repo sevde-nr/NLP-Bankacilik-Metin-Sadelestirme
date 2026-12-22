@@ -1,0 +1,489 @@
+{
+ "n": 41,
+ "disarida": [
+  1,
+  89,
+  118,
+  157,
+  182,
+  200,
+  205,
+  279,
+  303
+ ],
+ "ozet": {
+  "toplam": {
+   "ortanca": 51.9,
+   "ortalama": 77.9380487804878,
+   "p90": 165.9,
+   "en_uzun": 395.3
+  },
+  "uretim": {
+   "ortanca": 37.47,
+   "ortalama": 62.85292682926829,
+   "p90": 121.82,
+   "en_uzun": 395.2
+  },
+  "denetim_ve_diger": {
+   "ortanca": 12.659999999999997,
+   "ortalama": 15.085121951219513,
+   "p90": 26.509999999999998,
+   "en_uzun": 78.0
+  }
+ },
+ "ilk_uretim_token_sn": 9.01724638829464,
+ "tek_deneme": 33,
+ "kayitlar": [
+  {
+   "id": 8,
+   "kosu": "V2.9",
+   "toplam": 53.6,
+   "uretim": 29.24,
+   "ilk_uretim": 29.24,
+   "denetim_ve_diger": 24.360000000000003,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 311
+  },
+  {
+   "id": 26,
+   "kosu": "V2.9",
+   "toplam": 43.2,
+   "uretim": 29.83,
+   "ilk_uretim": 29.83,
+   "denetim_ve_diger": 13.370000000000005,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 297
+  },
+  {
+   "id": 33,
+   "kosu": "K0",
+   "toplam": 165.9,
+   "uretim": 114.58,
+   "ilk_uretim": 55.01,
+   "denetim_ve_diger": 51.32000000000001,
+   "deneme": 2,
+   "e2_dusulen": 0,
+   "ilk_token": 338
+  },
+  {
+   "id": 43,
+   "kosu": "K0",
+   "toplam": 88.1,
+   "uretim": 63.69,
+   "ilk_uretim": 63.69,
+   "denetim_ve_diger": 24.409999999999997,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 403
+  },
+  {
+   "id": 44,
+   "kosu": "K0",
+   "toplam": 102.0,
+   "uretim": 101.14,
+   "ilk_uretim": 101.14,
+   "denetim_ve_diger": 0.8599999999999994,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 633
+  },
+  {
+   "id": 46,
+   "kosu": "V2.9",
+   "toplam": 78.3,
+   "uretim": 51.79,
+   "ilk_uretim": 51.79,
+   "denetim_ve_diger": 26.509999999999998,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 504
+  },
+  {
+   "id": 54,
+   "kosu": "V2.9",
+   "toplam": 44.7,
+   "uretim": 28.96,
+   "ilk_uretim": 28.96,
+   "denetim_ve_diger": 15.740000000000002,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 313
+  },
+  {
+   "id": 73,
+   "kosu": "K0",
+   "toplam": 81.3,
+   "uretim": 55.94,
+   "ilk_uretim": 55.94,
+   "denetim_ve_diger": 25.36,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 370
+  },
+  {
+   "id": 75,
+   "kosu": "V2.9",
+   "toplam": 43.8,
+   "uretim": 28.94,
+   "ilk_uretim": 28.94,
+   "denetim_ve_diger": 14.859999999999996,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 329
+  },
+  {
+   "id": 81,
+   "kosu": "K0",
+   "toplam": 54.3,
+   "uretim": 37.47,
+   "ilk_uretim": 37.47,
+   "denetim_ve_diger": 16.83,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 254
+  },
+  {
+   "id": 82,
+   "kosu": "V2.9",
+   "toplam": 51.9,
+   "uretim": 38.23,
+   "ilk_uretim": 38.23,
+   "denetim_ve_diger": 13.670000000000002,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 303
+  },
+  {
+   "id": 83,
+   "kosu": "V2.9",
+   "toplam": 104.21000000000001,
+   "uretim": 73.93,
+   "ilk_uretim": 30.62,
+   "denetim_ve_diger": 30.28,
+   "deneme": 2,
+   "e2_dusulen": 45.79,
+   "ilk_token": 330
+  },
+  {
+   "id": 98,
+   "kosu": "K0",
+   "toplam": 395.3,
+   "uretim": 395.2,
+   "ilk_uretim": 135.94,
+   "denetim_ve_diger": 0.10000000000002274,
+   "deneme": 3,
+   "e2_dusulen": 0,
+   "ilk_token": 1400
+  },
+  {
+   "id": 101,
+   "kosu": "K0",
+   "toplam": 74.8,
+   "uretim": 74.68,
+   "ilk_uretim": 74.68,
+   "denetim_ve_diger": 0.11999999999999034,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 820
+  },
+  {
+   "id": 102,
+   "kosu": "V2.9",
+   "toplam": 28.6,
+   "uretim": 19.7,
+   "ilk_uretim": 19.7,
+   "denetim_ve_diger": 8.900000000000002,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 179
+  },
+  {
+   "id": 109,
+   "kosu": "K0",
+   "toplam": 95.3,
+   "uretim": 66.47,
+   "ilk_uretim": 66.47,
+   "denetim_ve_diger": 28.83,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 636
+  },
+  {
+   "id": 121,
+   "kosu": "K0",
+   "toplam": 43.6,
+   "uretim": 31.53,
+   "ilk_uretim": 31.53,
+   "denetim_ve_diger": 12.07,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 271
+  },
+  {
+   "id": 126,
+   "kosu": "K0",
+   "toplam": 43.7,
+   "uretim": 31.59,
+   "ilk_uretim": 31.59,
+   "denetim_ve_diger": 12.110000000000003,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 266
+  },
+  {
+   "id": 127,
+   "kosu": "K0",
+   "toplam": 54.9,
+   "uretim": 37.81,
+   "ilk_uretim": 17.1,
+   "denetim_ve_diger": 17.089999999999996,
+   "deneme": 2,
+   "e2_dusulen": 0,
+   "ilk_token": 174
+  },
+  {
+   "id": 128,
+   "kosu": "V2.9",
+   "toplam": 40.8,
+   "uretim": 32.02,
+   "ilk_uretim": 32.02,
+   "denetim_ve_diger": 8.779999999999994,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 261
+  },
+  {
+   "id": 136,
+   "kosu": "V2.9",
+   "toplam": 27.4,
+   "uretim": 19.45,
+   "ilk_uretim": 19.45,
+   "denetim_ve_diger": 7.949999999999999,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 209
+  },
+  {
+   "id": 139,
+   "kosu": "V2.9",
+   "toplam": 31.8,
+   "uretim": 23.98,
+   "ilk_uretim": 23.98,
+   "denetim_ve_diger": 7.82,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 217
+  },
+  {
+   "id": 148,
+   "kosu": "V2.9",
+   "toplam": 58.8,
+   "uretim": 46.14,
+   "ilk_uretim": 46.14,
+   "denetim_ve_diger": 12.659999999999997,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 403
+  },
+  {
+   "id": 155,
+   "kosu": "K0",
+   "toplam": 48.5,
+   "uretim": 37.81,
+   "ilk_uretim": 37.81,
+   "denetim_ve_diger": 10.689999999999998,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 312
+  },
+  {
+   "id": 169,
+   "kosu": "V2.9",
+   "toplam": 25.3,
+   "uretim": 16.93,
+   "ilk_uretim": 16.93,
+   "denetim_ve_diger": 8.370000000000001,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 185
+  },
+  {
+   "id": 195,
+   "kosu": "V2.9",
+   "toplam": 47.9,
+   "uretim": 36.54,
+   "ilk_uretim": 36.54,
+   "denetim_ve_diger": 11.36,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 307
+  },
+  {
+   "id": 198,
+   "kosu": "K0",
+   "toplam": 32.5,
+   "uretim": 24.03,
+   "ilk_uretim": 24.03,
+   "denetim_ve_diger": 8.469999999999999,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 206
+  },
+  {
+   "id": 199,
+   "kosu": "K0",
+   "toplam": 48.2,
+   "uretim": 30.92,
+   "ilk_uretim": 30.92,
+   "denetim_ve_diger": 17.28,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 289
+  },
+  {
+   "id": 209,
+   "kosu": "V2.9",
+   "toplam": 78.0,
+   "uretim": 60.25,
+   "ilk_uretim": 60.25,
+   "denetim_ve_diger": 17.75,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 462
+  },
+  {
+   "id": 219,
+   "kosu": "K0",
+   "toplam": 174.8,
+   "uretim": 173.96,
+   "ilk_uretim": 94.42,
+   "denetim_ve_diger": 0.8400000000000034,
+   "deneme": 2,
+   "e2_dusulen": 0,
+   "ilk_token": 916
+  },
+  {
+   "id": 220,
+   "kosu": "V2.9",
+   "toplam": 31.4,
+   "uretim": 21.65,
+   "ilk_uretim": 21.65,
+   "denetim_ve_diger": 9.75,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 205
+  },
+  {
+   "id": 224,
+   "kosu": "V2.9",
+   "toplam": 65.6,
+   "uretim": 65.5,
+   "ilk_uretim": 65.5,
+   "denetim_ve_diger": 0.09999999999999432,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 574
+  },
+  {
+   "id": 228,
+   "kosu": "V2.9",
+   "toplam": 39.6,
+   "uretim": 29.1,
+   "ilk_uretim": 29.1,
+   "denetim_ve_diger": 10.5,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 236
+  },
+  {
+   "id": 236,
+   "kosu": "V2.9",
+   "toplam": 199.82,
+   "uretim": 121.82,
+   "ilk_uretim": 45.4,
+   "denetim_ve_diger": 78.0,
+   "deneme": 2,
+   "e2_dusulen": 67.88,
+   "ilk_token": 492
+  },
+  {
+   "id": 244,
+   "kosu": "V2.9",
+   "toplam": 90.8,
+   "uretim": 76.49000000000001,
+   "ilk_uretim": 43.28,
+   "denetim_ve_diger": 14.309999999999988,
+   "deneme": 2,
+   "e2_dusulen": 0,
+   "ilk_token": 350
+  },
+  {
+   "id": 257,
+   "kosu": "V2.9",
+   "toplam": 38.6,
+   "uretim": 25.01,
+   "ilk_uretim": 25.01,
+   "denetim_ve_diger": 13.59,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 272
+  },
+  {
+   "id": 273,
+   "kosu": "K0",
+   "toplam": 48.3,
+   "uretim": 34.49,
+   "ilk_uretim": 34.49,
+   "denetim_ve_diger": 13.809999999999995,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 315
+  },
+  {
+   "id": 276,
+   "kosu": "V2.9",
+   "toplam": 129.4,
+   "uretim": 128.57,
+   "ilk_uretim": 128.57,
+   "denetim_ve_diger": 0.8300000000000125,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 1230
+  },
+  {
+   "id": 284,
+   "kosu": "V2.9",
+   "toplam": 44.6,
+   "uretim": 26.71,
+   "ilk_uretim": 26.71,
+   "denetim_ve_diger": 17.89,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 295
+  },
+  {
+   "id": 314,
+   "kosu": "V2.9",
+   "toplam": 213.13,
+   "uretim": 212.57999999999998,
+   "ilk_uretim": 100.78,
+   "denetim_ve_diger": 0.5500000000000114,
+   "deneme": 2,
+   "e2_dusulen": 108.87,
+   "ilk_token": 956
+  },
+  {
+   "id": 315,
+   "kosu": "V2.9",
+   "toplam": 32.7,
+   "uretim": 22.3,
+   "ilk_uretim": 22.3,
+   "denetim_ve_diger": 10.400000000000002,
+   "deneme": 1,
+   "e2_dusulen": 0,
+   "ilk_token": 248
+  }
+ ]
+}

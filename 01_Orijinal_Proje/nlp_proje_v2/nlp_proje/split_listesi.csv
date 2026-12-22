@@ -1,0 +1,330 @@
+final_id,banka,kategori,grup,split
+1,Akbank,Konut Finansmanı,s1,val
+2,Akbank,Bankacılık Hizmetleri,s2,train
+3,Akbank,Bankacılık Hizmetleri,s3,train
+4,Akbank,Kredili Mevduat,s4,train
+5,Akbank,Bankacılık Hizmetleri,s5,train
+6,Garanti BBVA,Tüketici Kredisi,s6,train
+7,Garanti BBVA,Tüketici Kredisi,g0,train
+8,Garanti BBVA,Hesap ve Mevduat,s8,val
+9,Garanti BBVA,Tüketici Kredisi,s9,train
+10,Garanti BBVA,Tüketici Kredisi,s10,train
+11,Akbank,Kredi Kartı,s11,test
+12,Garanti BBVA,Hesap ve Mevduat,s12,train
+13,Garanti BBVA,Taşıt Kredisi,g1,train
+14,Garanti BBVA,Konut Finansmanı,s14,test
+15,Garanti BBVA,Hesap ve Mevduat,s15,train
+16,Garanti BBVA,Taşıt Kredisi,s16,test
+17,Akbank,Kredili Mevduat,s17,train
+18,Garanti BBVA,Tüketici Kredisi,s18,train
+19,Akbank,Hesap ve Mevduat,s19,test
+20,Garanti BBVA,Tüketici Kredisi,g2,test
+21,Garanti BBVA,Konut Finansmanı,s21,train
+22,Garanti BBVA,Bankacılık Hizmetleri,s22,train
+23,Akbank,Kredi Kartı,s23,train
+24,Garanti BBVA,Kredili Mevduat,s24,train
+25,Akbank,Hesap ve Mevduat,s25,train
+26,Garanti BBVA,Tüketici Kredisi,g3,val
+27,Garanti BBVA,Bankacılık Hizmetleri,s27,train
+28,Akbank,Bankacılık Hizmetleri,s28,test
+29,Garanti BBVA,Kredi Kartı,s29,train
+30,Akbank,Hesap ve Mevduat,s30,train
+31,Garanti BBVA,Hesap ve Mevduat,s31,train
+32,Akbank,Hesap ve Mevduat,s32,train
+33,Garanti BBVA,Konut Finansmanı,s33,val
+34,Akbank,Konut Finansmanı,s34,train
+35,Garanti BBVA,Hesap ve Mevduat,s35,train
+36,Akbank,Kredi Kartı,s36,train
+37,Akbank,Kredi Kartı,s37,train
+38,Akbank,Hesap ve Mevduat,s38,train
+39,Akbank,Hesap ve Mevduat,s39,test
+40,Garanti BBVA,Konut Finansmanı,s40,train
+41,Akbank,Bankacılık Hizmetleri,s41,train
+42,Akbank,Hesap ve Mevduat,s42,train
+43,Garanti BBVA,Kredi Kartı,s43,val
+44,Akbank,Kredili Mevduat,s44,val
+45,Garanti BBVA,Tüketici Kredisi,g4,test
+46,Garanti BBVA,Tüketici Kredisi,s46,val
+48,Akbank,Kredi Kartı,s48,train
+49,Garanti BBVA,Hesap ve Mevduat,s49,train
+50,Akbank,Kredi Kartı,s50,train
+51,Garanti BBVA,Tüketici Kredisi,s51,train
+53,Garanti BBVA,Tüketici Kredisi,g5,train
+54,Garanti BBVA,Hesap ve Mevduat,s54,val
+55,Garanti BBVA,Tüketici Kredisi,g0,train
+56,Garanti BBVA,Kredi Kartı,s56,train
+57,Akbank,Hesap ve Mevduat,s57,test
+58,Garanti BBVA,Bankacılık Hizmetleri,s58,train
+59,Garanti BBVA,Tüketici Kredisi,g0,train
+60,Akbank,Hesap ve Mevduat,s60,train
+61,Garanti BBVA,Kredi Kartı,s61,train
+62,Garanti BBVA,Bankacılık Hizmetleri,s62,train
+64,Akbank,Bankacılık Hizmetleri,g6,train
+65,Garanti BBVA,Taşıt Kredisi,g7,train
+66,Akbank,Tüketici Kredisi,s66,train
+68,Akbank,Hesap ve Mevduat,s68,train
+70,Akbank,Bankacılık Hizmetleri,s70,train
+71,Garanti BBVA,Konut Finansmanı,s71,train
+72,Akbank,Kredili Mevduat,s72,test
+73,Akbank,Kredi Kartı,s73,val
+74,Akbank,Hesap ve Mevduat,s74,test
+75,Garanti BBVA,Taşıt Kredisi,g3,val
+76,Garanti BBVA,Hesap ve Mevduat,s76,train
+77,Akbank,Bankacılık Hizmetleri,s77,test
+78,Akbank,Bankacılık Hizmetleri,s78,train
+79,Garanti BBVA,Tüketici Kredisi,s79,train
+80,Akbank,Bankacılık Hizmetleri,s80,test
+81,Akbank,Konut Finansmanı,s81,val
+82,Garanti BBVA,Kredili Mevduat,s82,val
+83,Akbank,Hesap ve Mevduat,s83,val
+84,Garanti BBVA,Kredili Mevduat,s84,train
+85,Akbank,Konut Finansmanı,s85,train
+86,Garanti BBVA,Kredi Kartı,s86,train
+87,Garanti BBVA,Hesap ve Mevduat,s87,train
+88,Akbank,Bankacılık Hizmetleri,s88,train
+89,Garanti BBVA,Hesap ve Mevduat,s89,val
+90,Akbank,Kredili Mevduat,s90,train
+91,Akbank,Konut Finansmanı,s91,train
+92,Akbank,Bankacılık Hizmetleri,s92,train
+93,Garanti BBVA,Kredili Mevduat,s93,train
+94,Garanti BBVA,Kredili Mevduat,s94,train
+95,Garanti BBVA,Bankacılık Hizmetleri,s95,test
+96,Akbank,Tüketici Kredisi,g8,train
+97,Garanti BBVA,Hesap ve Mevduat,s97,train
+98,Akbank,Kredili Mevduat,s98,val
+99,Akbank,Tüketici Kredisi,s99,train
+100,Akbank,Kredi Kartı,s100,train
+101,Akbank,Kredili Mevduat,s101,val
+102,Garanti BBVA,Kredi Kartı,s102,val
+103,Garanti BBVA,Kredili Mevduat,s103,test
+104,Akbank,Bankacılık Hizmetleri,s104,train
+105,Garanti BBVA,Konut Finansmanı,s105,train
+106,Garanti BBVA,Kredi Kartı,s106,train
+107,Akbank,Tüketici Kredisi,s107,train
+108,Akbank,Bankacılık Hizmetleri,s108,train
+109,Garanti BBVA,Bankacılık Hizmetleri,s109,val
+110,Garanti BBVA,Hesap ve Mevduat,s110,train
+111,Akbank,Kredi Kartı,s111,train
+112,Akbank,Hesap ve Mevduat,s112,train
+113,Akbank,Kredili Mevduat,s113,train
+114,Akbank,Tüketici Kredisi,s114,train
+115,Akbank,Bankacılık Hizmetleri,s115,train
+116,Garanti BBVA,Kredili Mevduat,s116,test
+117,Akbank,Bankacılık Hizmetleri,s117,test
+118,Garanti BBVA,Kredi Kartı,s118,val
+119,Akbank,Bankacılık Hizmetleri,s119,train
+120,Akbank,Bankacılık Hizmetleri,s120,train
+121,Garanti BBVA,Taşıt Kredisi,s121,val
+122,Akbank,Konut Finansmanı,s122,train
+123,Akbank,Hesap ve Mevduat,s123,test
+124,Garanti BBVA,Taşıt Kredisi,s124,train
+125,Akbank,Konut Finansmanı,s125,train
+126,Garanti BBVA,Kredili Mevduat,s126,val
+127,Garanti BBVA,Taşıt Kredisi,s127,val
+128,Garanti BBVA,Hesap ve Mevduat,s128,val
+129,Akbank,Konut Finansmanı,s129,train
+130,Garanti BBVA,Tüketici Kredisi,s130,train
+131,Garanti BBVA,Konut Finansmanı,s131,train
+132,Garanti BBVA,Kredi Kartı,s132,train
+133,Akbank,Hesap ve Mevduat,s133,train
+134,Garanti BBVA,Konut Finansmanı,s134,train
+135,Akbank,Bankacılık Hizmetleri,s135,test
+136,Akbank,Bankacılık Hizmetleri,s136,val
+137,Akbank,Tüketici Kredisi,s137,train
+138,Garanti BBVA,Hesap ve Mevduat,s138,train
+139,Akbank,Bankacılık Hizmetleri,s139,val
+140,Garanti BBVA,Konut Finansmanı,s140,train
+141,Garanti BBVA,Kredili Mevduat,s141,train
+142,Garanti BBVA,Tüketici Kredisi,g7,train
+143,Akbank,Kredi Kartı,s143,train
+144,Akbank,Bankacılık Hizmetleri,s144,train
+145,Garanti BBVA,Konut Finansmanı,s145,train
+146,Garanti BBVA,Bankacılık Hizmetleri,s146,train
+147,Garanti BBVA,Taşıt Kredisi,s147,train
+148,Akbank,Konut Finansmanı,s148,val
+150,Akbank,Bankacılık Hizmetleri,s150,train
+151,Akbank,Bankacılık Hizmetleri,s151,train
+152,Garanti BBVA,Tüketici Kredisi,g9,train
+154,Garanti BBVA,Kredili Mevduat,s154,train
+155,Garanti BBVA,Kredili Mevduat,s155,val
+156,Garanti BBVA,Kredi Kartı,s156,train
+157,Akbank,Bankacılık Hizmetleri,s157,val
+158,Garanti BBVA,Kredi Kartı,s158,test
+159,Garanti BBVA,Konut Finansmanı,g5,train
+161,Garanti BBVA,Kredili Mevduat,s161,train
+162,Garanti BBVA,Taşıt Kredisi,g4,test
+163,Garanti BBVA,Taşıt Kredisi,s163,train
+164,Garanti BBVA,Tüketici Kredisi,s164,train
+165,Akbank,Kredili Mevduat,s165,train
+166,Garanti BBVA,Konut Finansmanı,s166,train
+167,Akbank,Bankacılık Hizmetleri,s167,train
+168,Garanti BBVA,Taşıt Kredisi,g10,test
+169,Akbank,Hesap ve Mevduat,s169,val
+170,Garanti BBVA,Tüketici Kredisi,s170,train
+171,Garanti BBVA,Kredili Mevduat,s171,train
+172,Akbank,Konut Finansmanı,s172,train
+173,Akbank,Kredi Kartı,s173,train
+174,Akbank,Bankacılık Hizmetleri,s174,train
+175,Garanti BBVA,Hesap ve Mevduat,s175,train
+176,Garanti BBVA,Konut Finansmanı,s176,train
+177,Akbank,Hesap ve Mevduat,s177,train
+178,Garanti BBVA,Kredili Mevduat,s178,train
+179,Garanti BBVA,Taşıt Kredisi,s179,train
+180,Akbank,Konut Finansmanı,s180,train
+182,Akbank,Kredi Kartı,s182,val
+183,Garanti BBVA,Tüketici Kredisi,g11,test
+184,Akbank,Bankacılık Hizmetleri,s184,train
+185,Garanti BBVA,Kredili Mevduat,s185,train
+186,Garanti BBVA,Bankacılık Hizmetleri,s186,train
+188,Garanti BBVA,Tüketici Kredisi,g2,test
+189,Garanti BBVA,Kredi Kartı,s189,test
+190,Akbank,Bankacılık Hizmetleri,s190,train
+191,Garanti BBVA,Bankacılık Hizmetleri,s191,train
+192,Akbank,Kredi Kartı,g6,train
+193,Garanti BBVA,Kredi Kartı,s193,test
+194,Garanti BBVA,Konut Finansmanı,s194,test
+195,Garanti BBVA,Taşıt Kredisi,s195,val
+196,Garanti BBVA,Tüketici Kredisi,s196,train
+197,Akbank,Konut Finansmanı,s197,train
+198,Garanti BBVA,Tüketici Kredisi,s198,val
+199,Garanti BBVA,Taşıt Kredisi,s199,val
+200,Akbank,Tüketici Kredisi,s200,val
+201,Akbank,Tüketici Kredisi,s201,train
+202,Akbank,Kredili Mevduat,s202,test
+203,Garanti BBVA,Hesap ve Mevduat,s203,test
+204,Garanti BBVA,Tüketici Kredisi,s204,train
+205,Akbank,Bankacılık Hizmetleri,s205,val
+206,Garanti BBVA,Taşıt Kredisi,g12,train
+207,Akbank,Kredi Kartı,s207,train
+208,Akbank,Bankacılık Hizmetleri,s208,train
+209,Garanti BBVA,Bankacılık Hizmetleri,s209,val
+210,Akbank,Kredi Kartı,s210,train
+212,Garanti BBVA,Tüketici Kredisi,g7,train
+213,Akbank,Kredi Kartı,s213,test
+214,Garanti BBVA,Taşıt Kredisi,g13,train
+215,Akbank,Hesap ve Mevduat,s215,train
+216,Garanti BBVA,Tüketici Kredisi,g2,test
+217,Akbank,Hesap ve Mevduat,s217,train
+218,Garanti BBVA,Tüketici Kredisi,s218,train
+219,Akbank,Konut Finansmanı,s219,val
+220,Akbank,Kredi Kartı,s220,val
+221,Akbank,Konut Finansmanı,s221,train
+222,Garanti BBVA,Tüketici Kredisi,s222,train
+223,Garanti BBVA,Kredi Kartı,s223,train
+224,Akbank,Bankacılık Hizmetleri,s224,val
+225,Akbank,Hesap ve Mevduat,s225,train
+226,Akbank,Hesap ve Mevduat,s226,train
+227,Akbank,Bankacılık Hizmetleri,s227,train
+228,Garanti BBVA,Hesap ve Mevduat,s228,val
+229,Akbank,Konut Finansmanı,s229,test
+230,Garanti BBVA,Konut Finansmanı,s230,train
+231,Garanti BBVA,Kredili Mevduat,g1,train
+233,Garanti BBVA,Kredi Kartı,s233,train
+234,Garanti BBVA,Kredi Kartı,s234,train
+235,Akbank,Konut Finansmanı,s235,train
+236,Garanti BBVA,Konut Finansmanı,s236,val
+237,Garanti BBVA,Tüketici Kredisi,s237,train
+238,Akbank,Tüketici Kredisi,s238,train
+239,Akbank,Tüketici Kredisi,s239,train
+240,Garanti BBVA,Konut Finansmanı,s240,train
+241,Akbank,Bankacılık Hizmetleri,s241,test
+242,Akbank,Konut Finansmanı,s242,train
+244,Akbank,Kredili Mevduat,s244,val
+245,Akbank,Bankacılık Hizmetleri,s245,train
+246,Akbank,Konut Finansmanı,s246,test
+247,Garanti BBVA,Taşıt Kredisi,s247,train
+248,Garanti BBVA,Kredili Mevduat,s248,train
+250,Akbank,Bankacılık Hizmetleri,s250,train
+251,Garanti BBVA,Hesap ve Mevduat,s251,train
+252,Garanti BBVA,Hesap ve Mevduat,s252,train
+253,Garanti BBVA,Kredi Kartı,s253,train
+254,Garanti BBVA,Hesap ve Mevduat,s254,test
+255,Garanti BBVA,Konut Finansmanı,s255,train
+256,Garanti BBVA,Konut Finansmanı,s256,test
+257,Akbank,Bankacılık Hizmetleri,s257,val
+258,Akbank,Kredi Kartı,s258,train
+259,Akbank,Kredili Mevduat,s259,train
+260,Akbank,Kredili Mevduat,s260,train
+261,Akbank,Hesap ve Mevduat,s261,train
+262,Garanti BBVA,Kredi Kartı,s262,train
+263,Garanti BBVA,Tüketici Kredisi,s263,train
+264,Garanti BBVA,Tüketici Kredisi,g12,train
+265,Akbank,Kredi Kartı,s265,train
+266,Garanti BBVA,Hesap ve Mevduat,s266,train
+267,Garanti BBVA,Kredi Kartı,s267,train
+268,Garanti BBVA,Kredi Kartı,s268,train
+269,Akbank,Konut Finansmanı,s269,train
+270,Garanti BBVA,Kredili Mevduat,s270,train
+271,Garanti BBVA,Tüketici Kredisi,g11,test
+272,Garanti BBVA,Hesap ve Mevduat,s272,train
+273,Garanti BBVA,Hesap ve Mevduat,s273,val
+275,Akbank,Kredi Kartı,g14,train
+276,Garanti BBVA,Kredi Kartı,s276,val
+278,Akbank,Tüketici Kredisi,s278,train
+279,Garanti BBVA,Bankacılık Hizmetleri,s279,val
+280,Akbank,Bankacılık Hizmetleri,s280,train
+281,Garanti BBVA,Kredi Kartı,s281,train
+282,Garanti BBVA,Konut Finansmanı,s282,train
+283,Akbank,Hesap ve Mevduat,s283,train
+284,Akbank,Konut Finansmanı,s284,val
+285,Akbank,Bankacılık Hizmetleri,s285,test
+286,Akbank,Bankacılık Hizmetleri,s286,train
+287,Akbank,Hesap ve Mevduat,s287,train
+288,Akbank,Kredi Kartı,s288,train
+289,Akbank,Konut Finansmanı,s289,train
+290,Akbank,Kredi Kartı,s290,train
+291,Akbank,Kredili Mevduat,s291,train
+292,Akbank,Hesap ve Mevduat,s292,test
+293,Akbank,Kredili Mevduat,s293,train
+294,Garanti BBVA,Taşıt Kredisi,g15,train
+295,Akbank,Kredili Mevduat,s295,train
+296,Garanti BBVA,Tüketici Kredisi,g13,train
+297,Garanti BBVA,Kredi Kartı,s297,train
+298,Garanti BBVA,Kredili Mevduat,s298,train
+299,Akbank,Kredili Mevduat,s299,train
+300,Akbank,Bankacılık Hizmetleri,g8,train
+301,Garanti BBVA,Tüketici Kredisi,g15,train
+302,Garanti BBVA,Tüketici Kredisi,g10,test
+303,Garanti BBVA,Taşıt Kredisi,g3,val
+304,Akbank,Kredi Kartı,s304,test
+305,Garanti BBVA,Kredi Kartı,s305,test
+306,Garanti BBVA,Kredili Mevduat,s306,train
+307,Akbank,Hesap ve Mevduat,s307,train
+308,Akbank,Kredili Mevduat,s308,train
+309,Garanti BBVA,Konut Finansmanı,s309,test
+310,Akbank,Hesap ve Mevduat,s310,train
+311,Garanti BBVA,Taşıt Kredisi,s311,test
+312,Garanti BBVA,Kredi Kartı,s312,train
+313,Akbank,Bankacılık Hizmetleri,s313,train
+314,Akbank,Kredi Kartı,s314,val
+315,Garanti BBVA,Kredi Kartı,s315,val
+317,Akbank,Bankacılık Hizmetleri,s317,train
+319,Garanti BBVA,Kredi Kartı,s319,test
+320,Akbank,Kredili Mevduat,s320,test
+321,Akbank,Hesap ve Mevduat,s321,train
+322,Akbank,Kredili Mevduat,s322,test
+324,Akbank,Bankacılık Hizmetleri,g14,train
+325,Garanti BBVA,Konut Finansmanı,g9,train
+326,Garanti BBVA,Konut Finansmanı,s326,train
+327,Garanti BBVA,Taşıt Kredisi,s327,train
+328,Akbank,Hesap ve Mevduat,s328,train
+329,Garanti BBVA,Kredi Kartı,s329,train
+330,Garanti BBVA,Hesap ve Mevduat,s330,train
+331,Akbank,Kredi Kartı,s331,train
+332,Garanti BBVA,Kredili Mevduat,s332,train
+333,Akbank,Bankacılık Hizmetleri,s333,train
+334,Akbank,Hesap ve Mevduat,s334,train
+335,Garanti BBVA,Kredili Mevduat,s335,train
+336,Akbank,Kredi Kartı,s336,train
+337,Akbank,Kredili Mevduat,s337,train
+338,Garanti BBVA,Kredi Kartı,s338,test
+339,Akbank,Bankacılık Hizmetleri,s339,train
+340,Garanti BBVA,Bankacılık Hizmetleri,s340,train
+342,Akbank,Kredi Kartı,s342,train
+343,Akbank,Kredi Kartı,s343,train
+344,Garanti BBVA,Taşıt Kredisi,s344,train
+345,Akbank,Konut Finansmanı,s345,train
+346,Garanti BBVA,Taşıt Kredisi,s346,train
+347,Garanti BBVA,Hesap ve Mevduat,s347,train
+348,Garanti BBVA,Kredi Kartı,s348,train
+350,Akbank,Kredili Mevduat,s350,train

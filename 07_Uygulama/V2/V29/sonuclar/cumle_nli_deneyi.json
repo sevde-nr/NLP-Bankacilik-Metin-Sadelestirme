@@ -1,0 +1,148 @@
+{
+  "train": {
+    "p_destek": {
+      "auc": 0.558,
+      "olculen": [
+        65,
+        96
+      ],
+      "esik": 0.9233455061912537
+    },
+    "p_kapsama": {
+      "auc": 0.525,
+      "olculen": [
+        65,
+        96
+      ],
+      "esik": 0.32515057921409607
+    },
+    "c_destek": {
+      "auc": 0.599,
+      "olculen": [
+        70,
+        105
+      ],
+      "esik": 0.010134642943739891
+    },
+    "c_kapsama": {
+      "auc": 0.563,
+      "olculen": [
+        70,
+        105
+      ],
+      "esik": 0.11470095813274384
+    },
+    "c_celiski": {
+      "auc": 0.561,
+      "olculen": [
+        70,
+        105
+      ],
+      "esik": -0.03320768475532532
+    }
+  },
+  "val_yapay": {
+    "p_destek": {
+      "auc": 0.562,
+      "olculen": [
+        41,
+        54
+      ],
+      "esik": 0.9233,
+      "yanlis_alarm": 0.0,
+      "yakalama": 0.037
+    },
+    "p_kapsama": {
+      "auc": 0.525,
+      "olculen": [
+        41,
+        54
+      ],
+      "esik": 0.3252,
+      "yanlis_alarm": 0.0,
+      "yakalama": 0.0
+    },
+    "c_destek": {
+      "auc": 0.588,
+      "olculen": [
+        50,
+        69
+      ],
+      "esik": 0.0101,
+      "yanlis_alarm": 0.04,
+      "yakalama": 0.058
+    },
+    "c_kapsama": {
+      "auc": 0.567,
+      "olculen": [
+        50,
+        69
+      ],
+      "esik": 0.1147,
+      "yanlis_alarm": 0.06,
+      "yakalama": 0.087
+    },
+    "c_celiski": {
+      "auc": 0.552,
+      "olculen": [
+        50,
+        69
+      ],
+      "esik": -0.0332,
+      "yanlis_alarm": 0.04,
+      "yakalama": 0.058
+    }
+  },
+  "val_pilot_insan": {
+    "p_destek": {
+      "auc": 0.433,
+      "olculen": [
+        12,
+        36
+      ],
+      "esik": 0.9233,
+      "yanlis_alarm": 0.083,
+      "yakalama": 0.028
+    },
+    "p_kapsama": {
+      "auc": 0.692,
+      "olculen": [
+        12,
+        36
+      ],
+      "esik": 0.3252,
+      "yanlis_alarm": 0.0,
+      "yakalama": 0.056
+    },
+    "c_destek": {
+      "auc": 0.305,
+      "olculen": [
+        16,
+        43
+      ],
+      "esik": 0.0101,
+      "yanlis_alarm": 0.25,
+      "yakalama": 0.047
+    },
+    "c_kapsama": {
+      "auc": 0.621,
+      "olculen": [
+        16,
+        43
+      ],
+      "esik": 0.1147,
+      "yanlis_alarm": 0.0,
+      "yakalama": 0.163
+    },
+    "c_celiski": {
+      "auc": 0.266,
+      "olculen": [
+        16,
+        43
+      ],
+      "esik": -0.0332,
+      "yanlis_alarm": 0.062,
+      "yakalama": 0.0
+    }
+  }
+}

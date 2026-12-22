@@ -1,0 +1,15 @@
+{
+  "n": 15,
+  "kararlar": {
+    "INCELEME": 11,
+    "RED": 4
+  },
+  "yontemler": {
+    "KURAL": 15
+  },
+  "aynen_kopya": 8,
+  "cikti_var": 11,
+  "yuksek_benzerlik": 11,
+  "sozluk_degisiklikleri": 11,
+  "dogrulama_sn": 664.4
+}

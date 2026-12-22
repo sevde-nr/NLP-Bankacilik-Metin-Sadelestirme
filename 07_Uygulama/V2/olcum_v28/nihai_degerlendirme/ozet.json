@@ -1,0 +1,57 @@
+{
+  "A_MEVCUT": {
+    "n": 48,
+    "kararlar": {
+      "RED": 24,
+      "INCELEME": 24
+    },
+    "cikti_tipleri": {
+      "HAM_MODEL": 44,
+      "YOK": 4
+    },
+    "otomatik_onay": 0,
+    "cikti_var": 44,
+    "aynen_kopya": 0,
+    "degistirilmis_cikti": 44,
+    "guvenlik_nedenleri": {},
+    "dogrulama_sn": 821.93
+  },
+  "B_E3": {
+    "n": 48,
+    "kararlar": {
+      "INCELEME": 32,
+      "RED": 16
+    },
+    "cikti_tipleri": {
+      "HAM_MODEL": 45,
+      "YOK": 3
+    },
+    "otomatik_onay": 0,
+    "cikti_var": 45,
+    "aynen_kopya": 0,
+    "degistirilmis_cikti": 45,
+    "guvenlik_nedenleri": {},
+    "dogrulama_sn": 828.21
+  },
+  "C_HIBRIT_V28": {
+    "n": 48,
+    "kararlar": {
+      "INCELEME": 45,
+      "RED": 3
+    },
+    "cikti_tipleri": {
+      "YOK": 34,
+      "TASLAK": 14
+    },
+    "otomatik_onay": 0,
+    "cikti_var": 14,
+    "aynen_kopya": 0,
+    "degistirilmis_cikti": 14,
+    "guvenlik_nedenleri": {
+      "kaynak_aynen_korundu": 31,
+      "kural_tabani_insan_incelemesi": 14,
+      "guvenli_birlesik_cikti_yok": 3
+    },
+    "dogrulama_sn": 1222.29
+  }
+}

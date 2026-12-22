@@ -1,0 +1,9 @@
+﻿Küme;İçerdiği sistemler;Durum
+50 val;E3 ham, V2.8, V2.9, Nihai;Karşılaştırılabilir (geliştirme verisi)
+15 val pilot;"V1, E1, E2, E3 ham; V2.6-Nihai";"Karşılaştırılabilir; çok küçük örneklem"
+Yerel val kaybı;V1, E1, E2, E3;Karşılaştırılabilir
+Eğitim ortamı val kaybı;V1, E1 / E2, E3;Gruplar arası karşılaştırılamaz (val sürümü farklı)
+48 test, V2 süreci;V1, E3 ham, V2.8;"Kendi içinde karşılaştırılabilir; test daha önce görüldü"
+48 test, V1 kayıtları;Eğitimsiz, V1 LoRA türleri;"Kendi içinde karşılaştırılabilir; metrik tanımları farklı"
+16 val, kol A;K0, A;"Kendi içinde karşılaştırılabilir; ayrı okuyucu"
+val ile test;—;Karşılaştırılamaz (farklı kayıtlar)

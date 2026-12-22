@@ -1,0 +1,1060 @@
+{
+ "aciklama": "Puanlama bitmeden acmayin.",
+ "kapsam": "val, 50 kayit; gelistirme verisi, bagimsiz test degil",
+ "bos_dosya_sha256": {
+  "kor_degerlendirme_degerlendirici_1.xlsx": "2e821247f7eb23f48d226575818c2eaf2a01dd15170a3a925b6d9375c6120436",
+  "kor_degerlendirme_degerlendirici_2.xlsx": "439cbfa75e6c92c25cb62d39c6e9db3195f7586290c21a6ede79edbe122a9157"
+ },
+ "eslesme": [
+  {
+   "id": 1,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MDE4Z",
+   "kritik_kodu": "K49S4"
+  },
+  {
+   "id": 1,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 1,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MDE4Z",
+   "kritik_kodu": "K4JJN"
+  },
+  {
+   "id": 8,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MSMNZ",
+   "kritik_kodu": "K4R33"
+  },
+  {
+   "id": 8,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 8,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MSMNZ",
+   "kritik_kodu": "KMT9N"
+  },
+  {
+   "id": 26,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MKVUK",
+   "kritik_kodu": "KEMPK"
+  },
+  {
+   "id": 26,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 26,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MKVUK",
+   "kritik_kodu": "K6JTA"
+  },
+  {
+   "id": 33,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MPGAG",
+   "kritik_kodu": "K4QG4"
+  },
+  {
+   "id": 33,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MQYY2",
+   "kritik_kodu": "KU4D6"
+  },
+  {
+   "id": 33,
+   "sistem": "V2.9",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 43,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MCJHL",
+   "kritik_kodu": "K9XDM"
+  },
+  {
+   "id": 43,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 43,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MCJHL",
+   "kritik_kodu": "KRW6N"
+  },
+  {
+   "id": 44,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MV8PA",
+   "kritik_kodu": "KJF2D"
+  },
+  {
+   "id": 44,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MH2CW",
+   "kritik_kodu": "KCK6R"
+  },
+  {
+   "id": 44,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MV8PA",
+   "kritik_kodu": "KXKTY"
+  },
+  {
+   "id": 46,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MBVXF",
+   "kritik_kodu": "KYZ8V"
+  },
+  {
+   "id": 46,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 46,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MBVXF",
+   "kritik_kodu": "KCDW5"
+  },
+  {
+   "id": 54,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "ME59E",
+   "kritik_kodu": "KZTBV"
+  },
+  {
+   "id": 54,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 54,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "ME59E",
+   "kritik_kodu": "K97HE"
+  },
+  {
+   "id": 73,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MYX53",
+   "kritik_kodu": "K37HZ"
+  },
+  {
+   "id": 73,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 73,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MYX53",
+   "kritik_kodu": "KH5LY"
+  },
+  {
+   "id": 75,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MZH6G",
+   "kritik_kodu": "KLG2G"
+  },
+  {
+   "id": 75,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 75,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MZH6G",
+   "kritik_kodu": "K3AU6"
+  },
+  {
+   "id": 81,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M3MK4",
+   "kritik_kodu": "KL4S3"
+  },
+  {
+   "id": 81,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 81,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M3MK4",
+   "kritik_kodu": "KQXYP"
+  },
+  {
+   "id": 82,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MV5LW",
+   "kritik_kodu": "KAU3U"
+  },
+  {
+   "id": 82,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "M24F5",
+   "kritik_kodu": "K3WS2"
+  },
+  {
+   "id": 82,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MV5LW",
+   "kritik_kodu": "KXBYR"
+  },
+  {
+   "id": 83,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MZDKW",
+   "kritik_kodu": "K7EA2"
+  },
+  {
+   "id": 83,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 83,
+   "sistem": "V2.9",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 89,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MH3HZ",
+   "kritik_kodu": "KS3MZ"
+  },
+  {
+   "id": 89,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 89,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MA9S3",
+   "kritik_kodu": "KSJKX"
+  },
+  {
+   "id": 98,
+   "sistem": "E3_ham",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 98,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 98,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MHL52",
+   "kritik_kodu": "KCXLD"
+  },
+  {
+   "id": 101,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M5SKP",
+   "kritik_kodu": "KRBZG"
+  },
+  {
+   "id": 101,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 101,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M5SKP",
+   "kritik_kodu": "KEHYM"
+  },
+  {
+   "id": 102,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MGLVR",
+   "kritik_kodu": "KABQV"
+  },
+  {
+   "id": 102,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 102,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MGLVR",
+   "kritik_kodu": "KCGDE"
+  },
+  {
+   "id": 109,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MK6FD",
+   "kritik_kodu": "K5UA5"
+  },
+  {
+   "id": 109,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "M4HVR",
+   "kritik_kodu": "KKDNZ"
+  },
+  {
+   "id": 109,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MK6FD",
+   "kritik_kodu": "K5UA5"
+  },
+  {
+   "id": 118,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MA5CZ",
+   "kritik_kodu": "KVUNQ"
+  },
+  {
+   "id": 118,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 118,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MA5CZ",
+   "kritik_kodu": "KQ4HM"
+  },
+  {
+   "id": 121,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MF4JY",
+   "kritik_kodu": "KLYXL"
+  },
+  {
+   "id": 121,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 121,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MF4JY",
+   "kritik_kodu": "KSVVB"
+  },
+  {
+   "id": 126,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M6CVF",
+   "kritik_kodu": "KU4UW"
+  },
+  {
+   "id": 126,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 126,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M6CVF",
+   "kritik_kodu": "KDX8Q"
+  },
+  {
+   "id": 127,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MCJML",
+   "kritik_kodu": "KWSSM"
+  },
+  {
+   "id": 127,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 127,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M9FXD",
+   "kritik_kodu": "K4JJC"
+  },
+  {
+   "id": 128,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MLBMP",
+   "kritik_kodu": "KNH67"
+  },
+  {
+   "id": 128,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 128,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MLBMP",
+   "kritik_kodu": "K9CLV"
+  },
+  {
+   "id": 136,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MKLKP",
+   "kritik_kodu": "K2THZ"
+  },
+  {
+   "id": 136,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 136,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MKLKP",
+   "kritik_kodu": "KHWUE"
+  },
+  {
+   "id": 139,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M9XXC",
+   "kritik_kodu": "KPPN2"
+  },
+  {
+   "id": 139,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 139,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M9XXC",
+   "kritik_kodu": "K9BC4"
+  },
+  {
+   "id": 148,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M3PED",
+   "kritik_kodu": "K32PT"
+  },
+  {
+   "id": 148,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 148,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M3PED",
+   "kritik_kodu": "K32PT"
+  },
+  {
+   "id": 155,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MZJQE",
+   "kritik_kodu": "KVNBG"
+  },
+  {
+   "id": 155,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 155,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MZJQE",
+   "kritik_kodu": "KYFK7"
+  },
+  {
+   "id": 157,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MLFL7",
+   "kritik_kodu": "KYGLY"
+  },
+  {
+   "id": 157,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "M7663",
+   "kritik_kodu": "KZYCM"
+  },
+  {
+   "id": 157,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MLFL7",
+   "kritik_kodu": "KMQLT"
+  },
+  {
+   "id": 169,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MX8MF",
+   "kritik_kodu": "KNQJ5"
+  },
+  {
+   "id": 169,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 169,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MX8MF",
+   "kritik_kodu": "KUNR5"
+  },
+  {
+   "id": 182,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M3WUW",
+   "kritik_kodu": "KGW5C"
+  },
+  {
+   "id": 182,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 182,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M3WUW",
+   "kritik_kodu": "KSZ8U"
+  },
+  {
+   "id": 195,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MJASK",
+   "kritik_kodu": "KPZRS"
+  },
+  {
+   "id": 195,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MRFNQ",
+   "kritik_kodu": "KVSQ6"
+  },
+  {
+   "id": 195,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MJASK",
+   "kritik_kodu": "KF737"
+  },
+  {
+   "id": 198,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MXD4G",
+   "kritik_kodu": "KTVZ9"
+  },
+  {
+   "id": 198,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 198,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MXD4G",
+   "kritik_kodu": "KTVZ9"
+  },
+  {
+   "id": 199,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MSR9J",
+   "kritik_kodu": "KG6VL"
+  },
+  {
+   "id": 199,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 199,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MSR9J",
+   "kritik_kodu": "K3MN7"
+  },
+  {
+   "id": 200,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MTU22",
+   "kritik_kodu": "KCQ89"
+  },
+  {
+   "id": 200,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MNBJC",
+   "kritik_kodu": "KWE6W"
+  },
+  {
+   "id": 200,
+   "sistem": "V2.9",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 205,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MFA8Q",
+   "kritik_kodu": "KQJMT"
+  },
+  {
+   "id": 205,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 205,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MFA8Q",
+   "kritik_kodu": "K28YJ"
+  },
+  {
+   "id": 209,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MAYCF",
+   "kritik_kodu": "KCU4G"
+  },
+  {
+   "id": 209,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MXL92",
+   "kritik_kodu": "KYYHB"
+  },
+  {
+   "id": 209,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MAYCF",
+   "kritik_kodu": "KZ363"
+  },
+  {
+   "id": 219,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MGJD8",
+   "kritik_kodu": "K3FTB"
+  },
+  {
+   "id": 219,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MNKJL",
+   "kritik_kodu": "KDD5A"
+  },
+  {
+   "id": 219,
+   "sistem": "V2.9",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 220,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M8TUL",
+   "kritik_kodu": "K2GN8"
+  },
+  {
+   "id": 220,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "ME6H2",
+   "kritik_kodu": "K4U99"
+  },
+  {
+   "id": 220,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M8TUL",
+   "kritik_kodu": "KRCW5"
+  },
+  {
+   "id": 224,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M9X3H",
+   "kritik_kodu": "K2CL4"
+  },
+  {
+   "id": 224,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 224,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M9X3H",
+   "kritik_kodu": "KYTV9"
+  },
+  {
+   "id": 228,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MRMEM",
+   "kritik_kodu": "KAXK8"
+  },
+  {
+   "id": 228,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 228,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MRMEM",
+   "kritik_kodu": "K673B"
+  },
+  {
+   "id": 236,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M2YMV",
+   "kritik_kodu": "KQQSU"
+  },
+  {
+   "id": 236,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MN53H",
+   "kritik_kodu": "KFPGL"
+  },
+  {
+   "id": 236,
+   "sistem": "V2.9",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 244,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MPYEL",
+   "kritik_kodu": "KMXJ4"
+  },
+  {
+   "id": 244,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MJSAH",
+   "kritik_kodu": "KGW3Y"
+  },
+  {
+   "id": 244,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M76K7",
+   "kritik_kodu": "KWTFT"
+  },
+  {
+   "id": 257,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "ML5B8",
+   "kritik_kodu": "KKQ62"
+  },
+  {
+   "id": 257,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "M6MJU",
+   "kritik_kodu": "KXAUX"
+  },
+  {
+   "id": 257,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "ML5B8",
+   "kritik_kodu": "KZR5X"
+  },
+  {
+   "id": 273,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M7L42",
+   "kritik_kodu": "KGWCV"
+  },
+  {
+   "id": 273,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 273,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M7L42",
+   "kritik_kodu": "K5L5B"
+  },
+  {
+   "id": 276,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M4BRQ",
+   "kritik_kodu": "K6KXB"
+  },
+  {
+   "id": 276,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 276,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M4BRQ",
+   "kritik_kodu": "K6G5D"
+  },
+  {
+   "id": 279,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MZGC2",
+   "kritik_kodu": "KAG24"
+  },
+  {
+   "id": 279,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 279,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "MZGC2",
+   "kritik_kodu": "K8MKX"
+  },
+  {
+   "id": 284,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M7KKN",
+   "kritik_kodu": "KHHER"
+  },
+  {
+   "id": 284,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MARFH",
+   "kritik_kodu": "K85RF"
+  },
+  {
+   "id": 284,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M7KKN",
+   "kritik_kodu": "KKWW7"
+  },
+  {
+   "id": 303,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MQS25",
+   "kritik_kodu": "KWVPR"
+  },
+  {
+   "id": 303,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 303,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M29LF",
+   "kritik_kodu": "KELT4"
+  },
+  {
+   "id": 314,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "MU9P3",
+   "kritik_kodu": "KB52M"
+  },
+  {
+   "id": 314,
+   "sistem": "V2.8",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 314,
+   "sistem": "V2.9",
+   "cikti_var": false,
+   "metin_kodu": null,
+   "kritik_kodu": null
+  },
+  {
+   "id": 315,
+   "sistem": "E3_ham",
+   "cikti_var": true,
+   "metin_kodu": "M9QVR",
+   "kritik_kodu": "KFCGS"
+  },
+  {
+   "id": 315,
+   "sistem": "V2.8",
+   "cikti_var": true,
+   "metin_kodu": "MBECR",
+   "kritik_kodu": "KG3NR"
+  },
+  {
+   "id": 315,
+   "sistem": "V2.9",
+   "cikti_var": true,
+   "metin_kodu": "M9QVR",
+   "kritik_kodu": "K6DRY"
+  }
+ ]
+}

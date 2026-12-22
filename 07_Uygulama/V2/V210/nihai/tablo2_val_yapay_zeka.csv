@@ -1,0 +1,9 @@
+﻿Ölçü;E3 ham model;V2.8;V2.9 / Nihai*
+Metin tam doğru;15;14;16
+Ağır anlam hatası;33;0;27
+Çıktı yok;1;35;6
+Sadelik (1-5, sunulanlar);2,73;1,07;2,73
+Akıcılık (1-5, sunulanlar);3,14;3,13;3,14
+Kritik bilgi: doğru;15;14;17
+Kritik bilgi: eksiksiz;14;11;36
+Kritik bilgi: doğru ve eksiksiz;9;11;16

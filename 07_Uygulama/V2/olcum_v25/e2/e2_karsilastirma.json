@@ -1,0 +1,150 @@
+{
+  "olcut": "Anlam korunan >= 11/15",
+  "ozet": {
+    "e1": {
+      "anlam_korunan": "3/15",
+      "K": 3,
+      "H": 11,
+      "Y": 1,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 3,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 8,
+        "RED": 7
+      },
+      "K_iken_RED": 0,
+      "H_iken_ONAY": 0
+    },
+    "mevcut": {
+      "anlam_korunan": "1/15",
+      "K": 1,
+      "H": 14,
+      "Y": 0,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 1,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 12,
+        "RED": 3
+      },
+      "K_iken_RED": 1,
+      "H_iken_ONAY": 0
+    },
+    "e2": {
+      "anlam_korunan": "4/15",
+      "K": 4,
+      "H": 11,
+      "Y": 0,
+      "olcut_11_15": false,
+      "anlam_korunan_ve_sadelesen_ikincil": 3,
+      "dogrulama_kararlari_15": {
+        "ONAY": 0,
+        "INCELEME": 12,
+        "RED": 3
+      },
+      "K_iken_RED": 2,
+      "H_iken_ONAY": 0
+    }
+  },
+  "kayit_kararlari": {
+    "1": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "33": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "44": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "73": {
+      "e1": "K",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "89": {
+      "e1": "K",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "118": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "K"
+    },
+    "126": {
+      "e1": "K",
+      "mevcut": "K",
+      "e2": "K"
+    },
+    "157": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "K"
+    },
+    "182": {
+      "e1": "Y",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "198": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "199": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "200": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "205": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    },
+    "273": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "K"
+    },
+    "279": {
+      "e1": "H",
+      "mevcut": "H",
+      "e2": "H"
+    }
+  },
+  "okuyucu": "ChatGPT (AI destekli kaynak karsilastirmasi)",
+  "notlar": {
+    "279": "A/B/C: cayma istisnalari kosul olarak tersine cevrilmis.",
+    "205": "A: resen duzeltme ve bilgi kosulu bozuk; B/C: ihbar yonu ters, muvafakat istisnasi eksik, bilgi kosulu bozuk.",
+    "73": "A: kesin muacceliyet olasiliga donusmus, gecikme faizi eksik; B: musteriye muaccel kilma yetkisi verilmis; C: anlam korunmus, baslik kusurlari var.",
+    "199": "A/B: iade disi bedeller iade edilir gosterilmis; C: iade ve talep taraflari ters.",
+    "33": "A/B/C: onceki sartlarin tamamlanmasi kosulu eksik; B/C: hak sahibi degismis.",
+    "198": "A: tahsil yetkisi musteriye aktarilmis; B: aile acentesi eklenmis; C: acentelik degisikligi ve aylik odeme eklenmis.",
+    "1": "A: vadesinde odenmeyen borc ve ayri ayri kapsami eksik; B: talep/onay yetkisi bankaya aktarilmis; C: yabanci dil ve eksik tanim.",
+    "126": "A/B/C: iki aylik bildirim ve istisnalar baglamda korunmus; B/C baslik ve dil kusurlari var.",
+    "44": "A: limit belirleme zamani degismis; B: sadece okul odemesi siniri zayiflamis, ve/veya degismis; C: kredili mevduat hesabi niteligi eksik.",
+    "118": "A: TCMB ust siniri kayip; B: kritik bilgide TCMB akdi faizi belirliyor denmis; C: dil tekrari olsa da faiz kosullari korunmus.",
+    "273": "A: talep ve mutabakat, kur ve kanallar korunmus; B: mutabakat yokken doviz islemi izni; C: islem kanallari ve ucret bilgisi eksik.",
+    "89": "A: yalnizca kapsami ve BHS baglantisi sade metinde eksik; B: BHS uygulama kosulu genisletilmis; C: BHS baglantisi kritik bilgide acik, kapsam korunmus.",
+    "157": "A: kritik bilgilerde yillik mil limiti eksik; B: anlam ve yillik limit korunmus; C: uygun kart turleri eksik.",
+    "200": "A/B/C: banka tahsil yetkisi musteriye aktarilmis.",
+    "182": "A: JSON ayrismiyor; B: karti veren taraf ve zorunluluk degismis; C: zorunda kalabilir ifadesi salt yetkiye donusmus."
+  },
+  "sinirlar": [
+    "Pilot gelistirme verisidir; bagimsiz test degildir.",
+    "n=15; tek okuyucu; hukukcu incelemesi degildir.",
+    "Mevcut ve E1 onceki uretimleri yeniden kullanildi."
+  ]
+}

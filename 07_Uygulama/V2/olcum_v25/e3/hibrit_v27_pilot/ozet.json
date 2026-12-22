@@ -1,0 +1,17 @@
+{
+  "n": 15,
+  "kararlar": {
+    "INCELEME": 14,
+    "RED": 1
+  },
+  "yontemler": {
+    "KURAL": 10,
+    "MODEL": 4,
+    "HIBRIT": 1
+  },
+  "aynen_kopya": 6,
+  "cikti_var": 14,
+  "yuksek_benzerlik": 10,
+  "sozluk_degisiklikleri": 10,
+  "dogrulama_sn": 579.66
+}

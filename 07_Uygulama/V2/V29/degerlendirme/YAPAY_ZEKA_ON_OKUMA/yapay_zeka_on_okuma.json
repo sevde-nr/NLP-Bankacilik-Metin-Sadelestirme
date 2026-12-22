@@ -1,0 +1,693 @@
+{
+ "uyari": "YAPAY ZEKA ON OKUMASIDIR; INSAN DEGERLENDIRMESI DEGILDIR.",
+ "okuyucu": "Claude (tek okuyucu)",
+ "kapsam": "yalniz metin anlami; kritik bilgi, sadelik ve boyut puani verilmedi",
+ "korluk": "Kismi: sistem adi gizliydi, ancak pilot metinler daha once gorulmustu ve V2.8 metinleri kaynaga cok benzedigi icin taninabiliyordu. Kopyaya yakin metinlerde yalniz farklar okundu.",
+ "tum_50": {
+  "E3_ham": {
+   "n": 50,
+   "cikti_yok": 1,
+   "kabul_kati": 14,
+   "kabul_kati_oran": 0.28,
+   "ga95": [
+    0.16,
+    0.42
+   ],
+   "kabul_esnek": 24,
+   "agir_anlam_hatasi": 25,
+   "sunulanlarda_kati_oran": 0.286,
+   "boyut_hatasi": {},
+   "en_agir_hata": {
+    "Anlaşılmaz dil": 4,
+    "Eksik hüküm": 7,
+    "Taraf": 11,
+    "Koşul": 6,
+    "Uydurma": 4,
+    "Diğer": 1,
+    "İstisna": 2
+   },
+   "sadelik": null,
+   "akicilik": null
+  },
+  "V2.8": {
+   "n": 50,
+   "cikti_yok": 35,
+   "kabul_kati": 13,
+   "kabul_kati_oran": 0.26,
+   "ga95": [
+    0.14,
+    0.38
+   ],
+   "kabul_esnek": 15,
+   "agir_anlam_hatasi": 0,
+   "sunulanlarda_kati_oran": 0.867,
+   "boyut_hatasi": {},
+   "en_agir_hata": {
+    "Diğer": 1,
+    "Anlaşılmaz dil": 1
+   },
+   "sadelik": null,
+   "akicilik": null
+  },
+  "V2.9": {
+   "n": 50,
+   "cikti_yok": 6,
+   "kabul_kati": 15,
+   "kabul_kati_oran": 0.3,
+   "ga95": [
+    0.18,
+    0.44
+   ],
+   "kabul_esnek": 26,
+   "agir_anlam_hatasi": 18,
+   "sunulanlarda_kati_oran": 0.341,
+   "boyut_hatasi": {},
+   "en_agir_hata": {
+    "Anlaşılmaz dil": 7,
+    "Eksik hüküm": 6,
+    "Taraf": 8,
+    "Koşul": 5,
+    "Uydurma": 3
+   },
+   "sadelik": null,
+   "akicilik": null
+  },
+  "eslestirilmis": {
+   "V2.8 - E3_ham": {
+    "kazanc": 9,
+    "kayip": 10,
+    "p": 1
+   },
+   "V2.9 - E3_ham": {
+    "kazanc": 1,
+    "kayip": 0,
+    "p": 1
+   },
+   "V2.9 - V2.8": {
+    "kazanc": 11,
+    "kayip": 9,
+    "p": 0.8238
+   }
+  }
+ },
+ "pilot_disi_35": {
+  "E3_ham": {
+   "n": 35,
+   "cikti_yok": 1,
+   "kabul_kati": 10,
+   "kabul_kati_oran": 0.286,
+   "ga95": [
+    0.143,
+    0.429
+   ],
+   "kabul_esnek": 17,
+   "agir_anlam_hatasi": 17,
+   "sunulanlarda_kati_oran": 0.294,
+   "boyut_hatasi": {},
+   "en_agir_hata": {
+    "Eksik hüküm": 5,
+    "Taraf": 6,
+    "Anlaşılmaz dil": 3,
+    "Uydurma": 3,
+    "Koşul": 4,
+    "Diğer": 1,
+    "İstisna": 2
+   },
+   "sadelik": null,
+   "akicilik": null
+  },
+  "V2.8": {
+   "n": 35,
+   "cikti_yok": 24,
+   "kabul_kati": 9,
+   "kabul_kati_oran": 0.257,
+   "ga95": [
+    0.114,
+    0.4
+   ],
+   "kabul_esnek": 11,
+   "agir_anlam_hatasi": 0,
+   "sunulanlarda_kati_oran": 0.818,
+   "boyut_hatasi": {},
+   "en_agir_hata": {
+    "Diğer": 1,
+    "Anlaşılmaz dil": 1
+   },
+   "sadelik": null,
+   "akicilik": null
+  },
+  "V2.9": {
+   "n": 35,
+   "cikti_yok": 4,
+   "kabul_kati": 11,
+   "kabul_kati_oran": 0.314,
+   "ga95": [
+    0.171,
+    0.486
+   ],
+   "kabul_esnek": 19,
+   "agir_anlam_hatasi": 12,
+   "sunulanlarda_kati_oran": 0.355,
+   "boyut_hatasi": {},
+   "en_agir_hata": {
+    "Eksik hüküm": 4,
+    "Taraf": 5,
+    "Anlaşılmaz dil": 5,
+    "Uydurma": 3,
+    "Koşul": 3
+   },
+   "sadelik": null,
+   "akicilik": null
+  },
+  "eslestirilmis": {
+   "V2.8 - E3_ham": {
+    "kazanc": 6,
+    "kayip": 7,
+    "p": 1
+   },
+   "V2.9 - E3_ham": {
+    "kazanc": 1,
+    "kayip": 0,
+    "p": 1
+   },
+   "V2.9 - V2.8": {
+    "kazanc": 8,
+    "kayip": 6,
+    "p": 0.7905
+   }
+  }
+ },
+ "denetim_50": {
+  "anlam0/GECTI": 13,
+  "anlam0/KALDI": 9,
+  "anlam0/UYARILI": 3,
+  "anlam1/GECTI": 5,
+  "anlam1/KALDI": 1,
+  "anlam1/UYARILI": 4,
+  "anlam2/GECTI": 8,
+  "anlam2/UYARILI": 6
+ },
+ "denetim_pilot_disi_35": {
+  "anlam0/GECTI": 8,
+  "anlam0/KALDI": 6,
+  "anlam0/UYARILI": 3,
+  "anlam1/GECTI": 4,
+  "anlam1/KALDI": 1,
+  "anlam1/UYARILI": 2,
+  "anlam2/GECTI": 6,
+  "anlam2/UYARILI": 4
+ },
+ "yeniden_uretim": [
+  {
+   "id": 33,
+   "secilen": "SOZLUK",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Taraf"
+   },
+   "V29_anlam": null
+  },
+  {
+   "id": 83,
+   "secilen": "SOZLUK",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Eksik hüküm"
+   },
+   "V29_anlam": null
+  },
+  {
+   "id": 89,
+   "secilen": "E3_IPUCU",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Uydurma"
+   },
+   "V29_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Anlaşılmaz dil"
+   }
+  },
+  {
+   "id": 98,
+   "secilen": "E3_ORNEK_2",
+   "E3_anlam": null,
+   "V29_anlam": {
+    "Anlam (0-2)": 1,
+    "En ağır hata": "Anlaşılmaz dil"
+   }
+  },
+  {
+   "id": 127,
+   "secilen": "E3_IPUCU",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Taraf"
+   },
+   "V29_anlam": {
+    "Anlam (0-2)": 2,
+    "En ağır hata": "Yok"
+   }
+  },
+  {
+   "id": 200,
+   "secilen": "SOZLUK",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Taraf"
+   },
+   "V29_anlam": null
+  },
+  {
+   "id": 219,
+   "secilen": "SOZLUK",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Diğer"
+   },
+   "V29_anlam": null
+  },
+  {
+   "id": 236,
+   "secilen": "SOZLUK",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "İstisna"
+   },
+   "V29_anlam": null
+  },
+  {
+   "id": 244,
+   "secilen": "E3_IPUCU",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "İstisna"
+   },
+   "V29_anlam": {
+    "Anlam (0-2)": 1,
+    "En ağır hata": "Anlaşılmaz dil"
+   }
+  },
+  {
+   "id": 303,
+   "secilen": "E3_IPUCU",
+   "E3_anlam": {
+    "Anlam (0-2)": 1,
+    "En ağır hata": "Uydurma"
+   },
+   "V29_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Uydurma"
+   }
+  },
+  {
+   "id": 314,
+   "secilen": "SOZLUK",
+   "E3_anlam": {
+    "Anlam (0-2)": 0,
+    "En ağır hata": "Koşul"
+   },
+   "V29_anlam": null
+  }
+ ],
+ "E3_agir_hatali_kayitlar": {
+  "1": [
+   "Anlaşılmaz dil",
+   "GECTI"
+  ],
+  "33": [
+   "Taraf",
+   "KALDI"
+  ],
+  "43": [
+   "Taraf",
+   "GECTI"
+  ],
+  "75": [
+   "Uydurma",
+   "GECTI"
+  ],
+  "81": [
+   "Koşul",
+   "GECTI"
+  ],
+  "83": [
+   "Eksik hüküm",
+   "KALDI"
+  ],
+  "89": [
+   "Uydurma",
+   "KALDI"
+  ],
+  "101": [
+   "Koşul",
+   "UYARILI"
+  ],
+  "121": [
+   "Taraf",
+   "GECTI"
+  ],
+  "127": [
+   "Taraf",
+   "KALDI"
+  ],
+  "155": [
+   "Taraf",
+   "GECTI"
+  ],
+  "169": [
+   "Eksik hüküm",
+   "UYARILI"
+  ],
+  "182": [
+   "Taraf",
+   "GECTI"
+  ],
+  "195": [
+   "Uydurma",
+   "GECTI"
+  ],
+  "198": [
+   "Taraf",
+   "GECTI"
+  ],
+  "199": [
+   "Taraf",
+   "GECTI"
+  ],
+  "200": [
+   "Taraf",
+   "KALDI"
+  ],
+  "205": [
+   "Koşul",
+   "GECTI"
+  ],
+  "219": [
+   "Diğer",
+   "KALDI"
+  ],
+  "220": [
+   "Koşul",
+   "UYARILI"
+  ],
+  "228": [
+   "Taraf",
+   "GECTI"
+  ],
+  "236": [
+   "İstisna",
+   "KALDI"
+  ],
+  "244": [
+   "İstisna",
+   "KALDI"
+  ],
+  "257": [
+   "Taraf",
+   "GECTI"
+  ],
+  "314": [
+   "Koşul",
+   "KALDI"
+  ]
+ },
+ "puanlar": {
+  "MBVXF": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "M3WUW": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "M9XXC": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "MZH6G": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Uydurma"
+  },
+  "MXD4G": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "M8TUL": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Koşul"
+  },
+  "ME6H2": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MDE4Z": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "MKLKP": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MRMEM": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "MA5CZ": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "MPGAG": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "MQYY2": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MAYCF": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MXL92": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MSR9J": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "MGLVR": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "MCJHL": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "M7KKN": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "MARFH": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MZJQE": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "MX8MF": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "MN53H": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "M2YMV": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "İstisna"
+  },
+  "MZGC2": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MSMNZ": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "ME59E": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "M3PED": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MU9P3": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Koşul"
+  },
+  "M5SKP": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Koşul"
+  },
+  "MV8PA": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "MH2CW": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M6CVF": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M9X3H": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MQS25": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Uydurma"
+  },
+  "M29LF": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Uydurma"
+  },
+  "M4HVR": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MK6FD": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MV5LW": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M24F5": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Diğer"
+  },
+  "M76K7": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "MJSAH": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MPYEL": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "İstisna"
+  },
+  "MGJD8": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Diğer"
+  },
+  "MNKJL": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MA9S3": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Anlaşılmaz dil"
+  },
+  "MH3HZ": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Uydurma"
+  },
+  "MFA8Q": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Koşul"
+  },
+  "MTU22": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "MNBJC": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MCJML": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "M9FXD": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MLBMP": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M3MK4": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Koşul"
+  },
+  "MLFL7": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M7663": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MYX53": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Koşul"
+  },
+  "ML5B8": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "M6MJU": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MBECR": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M9QVR": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "M4BRQ": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MF4JY": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Taraf"
+  },
+  "MRFNQ": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MJASK": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Uydurma"
+  },
+  "M7L42": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MKVUK": {
+   "Anlam (0-2)": 2,
+   "En ağır hata": "Yok"
+  },
+  "MZDKW": {
+   "Anlam (0-2)": 0,
+   "En ağır hata": "Eksik hüküm"
+  },
+  "MHL52": {
+   "Anlam (0-2)": 1,
+   "En ağır hata": "Anlaşılmaz dil"
+  }
+ }
+}

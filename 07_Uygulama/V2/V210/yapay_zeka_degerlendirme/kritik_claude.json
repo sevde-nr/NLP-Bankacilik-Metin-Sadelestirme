@@ -1,0 +1,743 @@
+{
+ "tur": "Yapay zekâ",
+ "okuyucu": "Claude",
+ "insan": false,
+ "korluk": "Kismi: kaynaktan aynen alinan cumleler V2.8 ve V2.9'u tahmin ettirebilir.",
+ "puan": {
+  "K2THZ": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KHWUE": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K3FTB": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 5,
+   "Uydurma var mı": "E",
+   "Not": "Taahhüt sayılmayıp ifadesi olumluya dönmüş; belge isteyen taraf ters"
+  },
+  "KDD5A": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KEMPK": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K6JTA": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K9CLV": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "TCMB yerine TMMT"
+  },
+  "KNH67": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "TCMB yerine TMMT"
+  },
+  "K6KXB": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K6G5D": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KB52M": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bildirimin yapılmaması koşulu yanlış"
+  },
+  "KZR5X": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Gönderim adresi yanlış"
+  },
+  "KXAUX": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KKQ62": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ve eksik madde"
+  },
+  "K4QG4": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Şubeler kefilin gösterilmiş; ön koşul eksik"
+  },
+  "KU4D6": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KG3NR": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K6DRY": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KFCGS": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Üç gecikme sınırının sonucu eksik"
+  },
+  "K28YJ": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 4,
+   "Uydurma var mı": "H",
+   "Not": "Başka kişiye ait yerine başka kişiden gelen"
+  },
+  "KQJMT": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 4,
+   "Uydurma var mı": "H",
+   "Not": "Aynı hata; bilme koşulu eksik"
+  },
+  "KPPN2": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Havalenin yapılmama nedeni yanlış"
+  },
+  "K9BC4": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Havalenin yapılmama nedeni yanlış"
+  },
+  "K49S4": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ifade"
+  },
+  "K4JJN": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ifade"
+  },
+  "KWSSM": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Bildirim koşulu eksik"
+  },
+  "K4JJC": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K8MKX": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KAG24": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KSVVB": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Dain-i mürtehin tarafı ters"
+  },
+  "KLYXL": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Dain-i mürtehin tarafı ters"
+  },
+  "KKDNZ": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Azami artış sınırı eksik"
+  },
+  "K5UA5": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KS3MZ": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "E",
+   "Not": "Yarım dolar uydurma"
+  },
+  "KSJKX": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "E",
+   "Not": "Yarım adet uydurma"
+  },
+  "KTVZ9": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Tahsil eden şirket gösterilmiş; prim yükümlülüğü eksik"
+  },
+  "KYZ8V": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ifade"
+  },
+  "KCDW5": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ifade"
+  },
+  "K37HZ": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KH5LY": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KCQ89": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Tahsil yetkisi müşteriye verilmiş; ücret yükümlülükleri eksik"
+  },
+  "KWE6W": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KVUNQ": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Akdi faizin uygulanacağı belirsiz"
+  },
+  "KQ4HM": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Akdi faizin uygulanacağı belirsiz"
+  },
+  "K32PT": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 3,
+   "Uydurma var mı": "H",
+   "Not": "Niteleme krediye bağlanmış"
+  },
+  "KWTFT": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Kesin hüküm yetkiye dönmüş"
+  },
+  "KMXJ4": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Çelişmeyen yerine çelişen"
+  },
+  "KGW3Y": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KRW6N": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk gerekçe"
+  },
+  "K9XDM": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk gerekçe; bankanın yetkisi eksik"
+  },
+  "KGWCV": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Kur hükmü eksik"
+  },
+  "K5L5B": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Kur hükmü eksik"
+  },
+  "KCK6R": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Okul ücreti ölçütü eksik"
+  },
+  "KJF2D": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "SMS süresi ve limit talebi eksik"
+  },
+  "KXKTY": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk madde"
+  },
+  "KCXLD": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Bildirim gerekmediği hâlde gerekli yazılmış"
+  },
+  "K2CL4": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Listeyi yayımlayan taraf yanlış"
+  },
+  "KYTV9": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Listeyi yayımlayan taraf yanlış"
+  },
+  "K85RF": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Sözleşme tarafları eksik"
+  },
+  "KKWW7": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KHHER": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KVNBG": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk bildirim maddesi"
+  },
+  "KYFK7": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk bildirim maddesi"
+  },
+  "KZ363": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "Geçerlilik hükmü uydurma"
+  },
+  "KCU4G": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 3,
+   "Uydurma var mı": "E",
+   "Not": "Geçerlilik hükmü uydurma; onay zorunluluğu yetkiye dönmüş"
+  },
+  "KYYHB": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KCGDE": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KABQV": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Ücretin doğma koşulu eksik"
+  },
+  "KXBYR": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KAU3U": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K3WS2": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KU4UW": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KDX8Q": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KYGLY": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Mil ile ödeme hakkı eksik"
+  },
+  "KMQLT": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KZYCM": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "K4R33": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Sözleşme yerine bilgilendirme"
+  },
+  "KMT9N": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Sözleşme yerine bilgilendirme"
+  },
+  "K97HE": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "Tümleşik hesap ve Telif ifadeleri yanlış"
+  },
+  "KZTBV": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "Tümleşik hesap ve Telif ifadeleri yanlış"
+  },
+  "KQQSU": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "Sınırlama ters; uydurma madde"
+  },
+  "KFPGL": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KRCW5": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "E",
+   "Not": "Uyarı hükmü uydurma"
+  },
+  "K4U99": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Boş aday"
+  },
+  "K2GN8": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "E",
+   "Not": "Uyarı hükmü uydurma"
+  },
+  "K3AU6": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KLG2G": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": "Ödememenin sonucu eksik"
+  },
+  "K7EA2": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk madde; TL koşulu eksik"
+  },
+  "KQXYP": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Peşin tahsilat hâli koşula dönmüş"
+  },
+  "KL4S3": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "H",
+   "Not": "Peşin tahsilat hâli koşula dönmüş"
+  },
+  "KUNR5": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ifade"
+  },
+  "KNQJ5": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk ifade"
+  },
+  "KSZ8U": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KGW5C": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Zorunda kalabilir yetkiye dönmüş"
+  },
+  "KEHYM": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Bozuk koşul"
+  },
+  "KRBZG": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Müşterinin fesih koşulu eksik"
+  },
+  "KAXK8": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Ödeme yapmayan taraf yanlış"
+  },
+  "K673B": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Ödeme yapmayan taraf yanlış"
+  },
+  "KF737": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KPZRS": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "E",
+   "Not": "İki taksit hükmü uydurma"
+  },
+  "KVSQ6": {
+   "Doğruluk (0-2)": 2,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 0,
+   "Uydurma var mı": "H",
+   "Not": ""
+  },
+  "KWVPR": {
+   "Doğruluk (0-2)": 1,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 2,
+   "Uydurma var mı": "E",
+   "Not": "Cayma ücreti ifadesi yanlış; sonuç eksik"
+  },
+  "KELT4": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 0,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "E",
+   "Not": "Ek ödeme zorunluluğu uydurma; sonuç eksik"
+  },
+  "KG6VL": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 1,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Ödemenin yönü ters"
+  },
+  "K3MN7": {
+   "Doğruluk (0-2)": 0,
+   "Tamlık (0-2)": 2,
+   "Yanlış madde sayısı": 1,
+   "Uydurma var mı": "H",
+   "Not": "Ödemenin yönü ters"
+  }
+ }
+}

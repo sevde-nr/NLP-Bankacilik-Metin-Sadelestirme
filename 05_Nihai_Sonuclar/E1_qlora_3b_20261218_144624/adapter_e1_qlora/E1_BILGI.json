@@ -1,0 +1,33 @@
+{
+ "deney": "E1",
+ "temel": "Qwen/Qwen2.5-3B-Instruct",
+ "revizyon": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+ "yontem": "QLoRA NF4 double-quant fp16",
+ "veri_sha256": {
+  "train.jsonl": "49ff5c1eba51bf82102719a739193760b241a5943efc7fa74f448c6dbcec42b5",
+  "val.jsonl": "e4ad9348110ee817bff79d51437b9bbe1e9c2a630494de76da26d0d35209ff8a"
+ },
+ "en_iyi": {
+  "epoch": 3.0,
+  "adim": 45,
+  "eval_loss": 0.5358926057815552
+ },
+ "tum_epochlar": [
+  {
+   "epoch": 1.0,
+   "adim": 15,
+   "eval_loss": 0.5983239412307739
+  },
+  {
+   "epoch": 2.0,
+   "adim": 30,
+   "eval_loss": 0.5434511303901672
+  },
+  {
+   "epoch": 3.0,
+   "adim": 45,
+   "eval_loss": 0.5358926057815552
+  }
+ ],
+ "adapter_sha256": "36f0fbdc9db33f09300e462c66a59cc8a03c4f0173dfd8a5d5ac39f27b95bb8d"
+}

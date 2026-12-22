@@ -1,0 +1,17 @@
+{
+  "scope": "historically_exposed_test",
+  "test_sha256": "867fe86d5a5000ca23bfe757f1c35b8d27bd8436f19b57f0d401c0613a3d3c17",
+  "inputs": {
+    "A_MEVCUT": "db8634ccc39f79188183489348a33bc8dd6e81b08dcf342f1e1fe7e6265d1c49",
+    "B_E3": "4af94eb097cbc7c78f641c99d94447c3fbaa79fc47d68f9272466b165e16ef5d"
+  },
+  "frozen_manifest": "63388dfce3796671f3a0a46bd3e066c7d54df5e7faaeb05c7dff28fbafa1d6b5",
+  "evaluation_script": "c0bd12a6faf457618c3d2271dcf5aa167a72a116ad97d828b9de7f6fef474b8c",
+  "nli": true,
+  "new_generation": false,
+  "systems": [
+    "A_MEVCUT",
+    "B_E3",
+    "C_HIBRIT_V28"
+  ]
+}
