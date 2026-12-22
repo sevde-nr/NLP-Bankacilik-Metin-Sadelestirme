@@ -1,5 +1,8 @@
-# Surumler toplama sirasinda kaydedilmedi; sabitlenmedi.
-pandas
-requests
-beautifulsoup4
-pymupdf
+# MEVCUT ORTAM: 22.12.2026'da sistem Python 3.12 ortaminda kurulu olan surumler.
+# TARIHSEL KAYIT: Toplama sirasinda (11-18.10.2026) surum listesi kaydedilmedi.
+# Bu paketlerin kurulum tarihleri (28.09 ve 11.10.2026) indirmelerden oncedir; ayni
+# surumlerin kullanildigina isaret eder, ancak o doneme ait bir kayit yerine gecmez.
+pandas==3.0.6
+requests==2.34.2
+beautifulsoup4==4.15.0
+pymupdf==1.28.2

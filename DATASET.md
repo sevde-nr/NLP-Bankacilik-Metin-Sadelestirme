@@ -2,9 +2,9 @@
 
 ## Nasıl hazırlandı
 
-1. **Toplama.** Başlangıç veri havuzu, araştırmacı tarafından bankaların kamuya açık kaynaklarından (sözleşme ve bilgilendirme formları) web scraping ile toplandı. Kod: `scraping/`. Temizleme ve seçim sonrası havuzda 4.149 aday metin vardır (Akbank 2.325, İş Bankası 1.545, Garanti BBVA 279).
-2. **İlk veri seti: 329 kayıt.** Araştırmacı tarafından manuel hazırlandı (Garanti BBVA 170, Akbank 159).
-3. **Genişletme: 299 kayıt.** Mevcut veri havuzu üzerinden yapay zekâ desteğiyle gerçekleştirildi: E2 için 100, E3 için 199 kayıt. Kod ve raporlar: `10_Veri_Surumleri/`. E3 için hazırlanan 200 kayıttan biri, kaynağındaki sorumluluk belirsizliği nedeniyle çıkarıldı.
+1. **Toplama.** Web scraping proje kapsamında araştırmacı tarafından gerçekleştirildi. Bankaların kamuya açık sayfalarından 131 PDF belge (sözleşme ve bilgilendirme formu) indirildi: Garanti BBVA 38 (11 Ekim 2026), İş Bankası 41 (17 Ekim 2026), Akbank 52 (18 Ekim 2026). Kod: `scraping/`. Toplama sırasındaki paket sürümleri kaydedilmedi; `scraping/requirements.txt` mevcut ortamın sürümlerini verir. Temizleme ve seçim sonrası havuzda 4.149 aday metin vardır (Akbank 2.325, İş Bankası 1.545, Garanti BBVA 279).
+2. **İlk 329 kayıt.** Bu havuzdan araştırmacı tarafından manuel hazırlandı (Garanti BBVA 170, Akbank 159).
+3. **Sonraki 299 kayıt.** Aynı havuz üzerinden yapay zekâ desteğiyle hazırlandı: E2 için 100, E3 için 199 kayıt. Kod ve raporlar: `10_Veri_Surumleri/`. E3 için hazırlanan 200 kayıttan biri, kaynağındaki sorumluluk belirsizliği nedeniyle çıkarıldı.
 
 Genişletme kayıtları ve otomatik kontrolleri bağımsız bir hukukçu tarafından incelenmedi.
 
@@ -58,7 +58,7 @@ Genişletme kayıtları ve otomatik kontrolleri bağımsız bir hukukçu tarafı
 | `metin birebir eşleşti` | 236 | İlk 329 kayıtta bağlantı saklanmamıştı; metin, toplama havuzuyla birebir eşleştirilerek bulundu |
 | `metin birden çok belgede var` | 93 | Aynı metin birden çok belgede geçiyor; hangisinden alındığı bilinmiyor, bütün adaylar yazıldı |
 
-Bağlantıların bugün açılıp açılmadığı denetlenmedi. Erişim tarihleri kaydedilmemiştir.
+İndirme tarihleri, indirilen dosyaların tarihlerine dayanır. Bağlantıların bugün açılıp açılmadığı denetlenmedi.
 
 ## Paylaşım izni
 

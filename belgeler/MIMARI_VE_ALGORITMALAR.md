@@ -1,6 +1,6 @@
 # Sistem mimarisi ve algoritmalar
 
-Kaynak kodun açıklama satırları ve sabitlerinden derlendi; kod `kaynak_kod/` içindedir.
+Kaynak kodun açıklama satırları ve sabitlerinden derlendi; kod `07_Uygulama/V2` içindedir.
 
 ## Akış (nihai motor)
 
@@ -45,6 +45,3 @@ Derlem düzeyi SARI (EASSE tanımı izlendi, paketle doğrulanmadı), KBKO (biri
 
 ## Sürümler
 V1: tek model, sayı puanına göre en çok 4 örnekleme. V2.1-V2.4: denetim modülleri. V2.5: üretim ayarı deneyleri. V2.6-V2.8: kural ağırlıklı hibrit. V2.9: model adayı öncelikli hibrit ve yeniden üretim. V2.10: V2.9 + denenen taraf normalizasyonu; nihai motor bu sürümün normalizasyonsuz ayarıdır.
-
----
-Belgedeki bazı dosya yolları ayrı rapor kanıt paketine aittir.

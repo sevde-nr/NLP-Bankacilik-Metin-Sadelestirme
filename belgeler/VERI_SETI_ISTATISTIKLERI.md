@@ -1,6 +1,6 @@
 # Veri seti istatistikleri
 
-Bu belge paket için veri dosyalarından hesaplandı. Test kümesinin metinleri açılmadı; test sayıları yalnız `split_listesi.csv` dosyasındandır.
+Veri dosyalarından hesaplandı. Test kümesinin metinleri açılmadı; test sayıları yalnız `split_listesi.csv` dosyasındandır.
 
 ## Banka dağılımı
 
@@ -53,10 +53,7 @@ Bu belge paket için veri dosyalarından hesaplandı. Test kümesinin metinleri 
 
 - Düzeltilmiş val, özgün val ile aynı 50 kaydı içerir; 21 kaydın referansı değişmiştir. Raporlanan otomatik metrikler özgün val iledir.
 - İş Bankası kayıtları yalnız E2 ve E3 eğitim verisindedir; val ve testte yoktur.
-- E3 eğitim verisi: E2 (331) + 199 yeni kayıt = 530. Hazırlanan 200 kaydın biri sorumluluk belirsizliği nedeniyle çıkarıldı (`E3_hazirlik/E3_BILGI.json`). `E3_hazirlik/README.md` 531 kayıtlık öneri aşamasını anlatır.
-- Bölmeler arası yakın benzerler (üç sözcüklük dizi Jaccard): train 6-val 199 (0,78), train 214-test 20 (0,62), train 344-val 199 (0,51), train 266-val 109 (0,50). Kaynak: `v1_denetim`, PROJE_DURUMU bölüm 5 ve 16.
-- E3 için eklenen kayıtların sade metinlerini yapay zekâ (Claude) yazdı (`E3_hazirlik/README.md`). E2 kayıtları için belgede yalnız "elle yazıldı" denir; yazarı raporda netleştirin. İkisinde de bağımsız hukukçu incelemesi yapılmadı.
-- Tam veri dosyaları (`*.jsonl`) ve bütün metinleri içeren inceleme dökümleri pakete konmadı.
-
----
-Belgedeki bazı dosya yolları ayrı rapor kanıt paketine aittir.
+- E3 eğitim verisi: E2 (331) + 199 yeni kayıt = 530. Hazırlanan 200 kaydın biri sorumluluk belirsizliği nedeniyle çıkarıldı. `10_Veri_Surumleri/E3_ONERI/README.md` 531 kayıtlık öneri aşamasını anlatır.
+- Bölmeler arası yakın benzerler (üç sözcüklük dizi Jaccard): train 6-val 199 (0,78), train 214-test 20 (0,62), train 344-val 199 (0,51), train 266-val 109 (0,50).
+- Eklenen 299 kayıt yapay zekâ desteğiyle hazırlandı; bağımsız hukukçu incelemesi yapılmadı.
+- Tam veri dosyaları (`*.jsonl`) depoda yoktur; ayrıntı `DATASET.md`.
